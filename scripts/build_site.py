@@ -59,7 +59,10 @@ for i,p in enumerate(P):
 def short(s,n): return s if len(s)<=n else s[:n].rsplit(' ',1)[0]+' …'
 out=[dict(p=d['p'],l=d['l'],h=join(d['h']),t=short(join(d['t']),230)) for d in docs]
 J=lambda f,x:(D/f).write_text(json.dumps(x,ensure_ascii=False,separators=(',',':')))
-J('book.json',dict(pages=pages,docs=out)); J('text.json',txt)
+LB={p['label']:i for i,p in enumerate(P)}
+# von Hand geführte Bezüge zu anderen Editionen
+refs=[dict(p=[LB[x] for x in r['seiten']],z=[LB[r['von'][0]],r['von'][1]],h=r['titel'],t=r['text'],a=r['link'],u=r['url']) for r in json.load(open(R/'data/bezuege.json'))]
+J('book.json',dict(pages=pages,docs=out,refs=refs)); J('text.json',txt)
 T=[]
 for p in P:
     if p['lines']: T.append(f"=== {p['label']} ===\n"+'\n'.join(l['t'] for l in p['lines'] if l['k']!='p'))

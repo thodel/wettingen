@@ -1,0 +1,29 @@
+[
+ {
+  "seiten": [
+   "172r",
+   "172v"
+  ],
+  "von": [
+   "172r",
+   32
+  ],
+  "titel": "Auch in der Königsfelden-Edition",
+  "text": "Die Urkunde «Erkantnuß der eitgnossen …» vom 4. Juni 1462 ist dort nach StAAG U.17/0720 ediert: Die eidgenössischen Ratsboten entscheiden zwischen den Klöstern Muri, Wettingen und Königsfelden und den Leuten von Villmergen über ausstehende Zinsen.",
+  "link": "StAAG U.17/0720",
+  "url": "https://koenigsfelden.sources-online.org/data/docs/U-17_0720.xml"
+ },
+ {
+  "seiten": [
+   "80v"
+  ],
+  "von": [
+   "80v",
+   16
+  ],
+  "titel": "Bezug zu Königsfelden",
+  "text": "Die Randnotiz erinnert an die Ermordung König Albrechts durch Herzog Johann im Jahr 1308, «in loco ubi iam est Küngsffelden». In der Edition hat sie keine Entsprechung.",
+  "link": "Königsfelden-Edition",
+  "url": "https://koenigsfelden.sources-online.org/"
+ }
+]

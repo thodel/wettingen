@@ -27,7 +27,8 @@
   const regLink = (h) => h.replace(/([ivxlcj]+)(o?)([\s.:\/]*)$/i, (m, r, o, z) => { const p = byOld.get(roman(r)); return p ? `<a class="reg" href="${href(p)}" title="Altes Blatt ${esc(r)}, heute ${esc(p.l)}">${r}${o}</a>${z}` : m; });
 
   const SECT = [["1r", "Register"], ["5r", "Vorrede"], ["5v", "Gründung des Klosters"], ["6r", "Weihe der Kirche und Ablässe"], ["8r", "Privilegien der Päpste"], ["17r", "Privilegien der Kaiser und Könige, Schirmbriefe der Herzöge"], ["23r", "Privilegien des Zisterzienserordens"], ["30r", "Urkunden zum Besitz: Schenkungen, Tausch und andere Geschäfte"], ["268v", "Wappenbuch von 1620: Stifter, Äbte, Wohltäter"], ["276r", "Fortsetzung des Urkundenbuchs"], ["285r", "Urkunden, meist Nachträge des 16. Jahrhunderts"]];
-  function docRow(d) { const p = B.pages[d.p]; return `<a class="row drow" href="${href(p, "z=" + d.l)}"><span class="num">${esc(name(p))}</span><span><span class="who">${esc(d.h || "Ohne Überschrift")}</span><span class="reg">${esc(d.t)}</span></span></a>`; }
+  const refBox = (r, i) => `<p class="ref-box"><b>${esc(r.h)}.</b> ${esc(r.t)} <a href="${esc(r.u)}" target="_blank" rel="noopener">${esc(r.a)} ↗</a> · <a href="${href(B.pages[r.z[0]], "z=" + r.z[1])}">${r.z[0] === i ? "Stelle zeigen" : "Anfang auf " + esc(name(B.pages[r.z[0]]))}</a></p>`;
+  function docRow(d) { const p = B.pages[d.p]; return `<a class="row drow" href="${href(p, "z=" + d.l)}"><span class="num">${esc(name(p))}</span><span><span class="who">${esc(d.h || "Ohne Überschrift")}</span><span class="reg">${esc(d.t)}</span>${B.refs.some((r) => r.z[0] === d.p && r.z[1] === d.l) ? `<span class="tag">auch in der Königsfelden-Edition</span>` : ""}</span></a>`; }
 
   function home() {
     nav("buch"); const text = B.pages.filter((p) => p.n), leaf = B.pages.filter((p) => !/ruler|card|Colorchecker/i.test(p.l));
@@ -53,6 +54,7 @@
     app.innerHTML = `<div class="letter"><section class="pane textpane">
         <div class="lnav">${L ? `<a href="${href(L)}">← ${esc(name(L))}</a>` : "<span></span>"}<a href="#/">Alle Seiten</a>${M ? `<a href="${href(M)}">${esc(name(M))} →</a>` : "<span></span>"}</div>
         <h1>${esc(name(p))}</h1><p class="small muted">Staatsarchiv Aargau, AA/3116${p.o ? ` · alte Zählung ${esc(p.o)}` : ""} · <a href="https://www.e-codices.unifr.ch/de/saa/AA3116/${encodeURIComponent(p.l)}" target="_blank" rel="noopener">bei e-codices ↗</a></p>
+        ${B.refs.filter((r) => r.p.includes(i)).map((r) => refBox(r, i)).join("")}
         <p class="tools"><label><input type="checkbox" id="ab" ${ab ? "checked" : ""}> aufgelöste Abkürzungen kursiv</label><label><input type="checkbox" id="br" ${br ? "checked" : ""}> in Klammern</label><label><input type="checkbox" id="fl" ${fl ? "checked" : ""}> Fliesstext</label></p>
         <div id="reading" class="${ab ? "ab" : ""} ${br ? "br-on" : ""} ${fl ? "flow" : ""}"><div class="text">${body}</div></div></section>
       <section class="pane imgpane"><div id="osd" role="img" aria-label="Bild von ${esc(name(p))}"></div><p class="small muted imgcap">Auf eine Zeile oder ins Bild zeigen verbindet Text und Bild. Bild: e-codices, über IIIF.</p></section></div>`;
