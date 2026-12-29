@@ -41,6 +41,14 @@ def old_nr(label):
     elif near: o=Counter(near).most_common(1)[0][0]
     return max(0,n+o)
 pages=[]; docs=[]; cur=None; txt=[]
+# Namen: je Zeile [von, bis, Klasse, Eintrag im Register]
+rows=lambda f:[json.loads(l) for l in open(R/'data'/f)]
+NAMES=rows('names.jsonl'); REG=json.load(open(R/'data/register.json')); at={}
+assert len(NAMES)==len(REG['mentions']),'register.json passt nicht zu names.jsonl'
+for n,i in zip(NAMES,REG['mentions']):
+    for k,l,a,b in n['at']: at.setdefault((k,l),[]).append([a,b,n['t'][0].lower(),i or ''])
+YEAR={}
+for d in rows('dates.jsonl'): YEAR.setdefault(d['a'][0],[]).append(d)
 for i,p in enumerate(P):
     L=p['lines']; old=rom(old_nr(p['label']))
     prev=None
@@ -53,16 +61,27 @@ for i,p in enumerate(P):
         if l['k'] in 'hst': prev=l['k']
     ink=[l for l in L if l['k'] not in 'fp']
     pages.append(dict(k=p['key'],l=p['label'],i=p['iiif'],o=old,n=len(ink)))
-    (D/'p'/(p['key']+'.json')).write_text(json.dumps([[l['k'],l['t'],l['g']] for l in L],ensure_ascii=False,separators=(',',':')))
+    (D/'p'/(p['key']+'.json')).write_text(json.dumps([[l['k'],l['t'],l['g'],*([sorted(at[p['key'],n])] if (p['key'],n) in at else [])] for n,l in enumerate(L)],ensure_ascii=False,separators=(',',':')))
     body=join([plain(l['t']) for l in L if l['k'] in 'hst']); rest=[plain(l['t']) for l in L if l['k'] in 'mz']
     txt.append(' · '.join([x for x in [body,*rest] if x]))
 def short(s,n): return s if len(s)<=n else s[:n].rsplit(' ',1)[0]+' …'
-out=[dict(p=d['p'],l=d['l'],h=join(d['h']),t=short(join(d['t']),230)) for d in docs]
+PI={p['key']:i for i,p in enumerate(P)}; end=[(d['p'],d['l']) for d in docs[1:]]+[(len(P),0)]
+def year(i,d):
+    a=(d['p'],d['l']); z=[x for k in range(d['p'],min(end[i][0]+1,len(P))) for x in YEAR.get(P[k]['key'],[]) if a<=(k,x['a'][1])<end[i]]
+    return dict(y=z[0]['y']) if z else {}
+out=[dict(p=d['p'],l=d['l'],h=join(d['h']),t=short(join(d['t']),230),**year(i,d)) for i,d in enumerate(docs)]
 J=lambda f,x:(D/f).write_text(json.dumps(x,ensure_ascii=False,separators=(',',':')))
 LB={p['label']:i for i,p in enumerate(P)}
 # von Hand geführte Bezüge zu anderen Editionen
 refs=[dict(p=[LB[x] for x in r['seiten']],z=[LB[r['von'][0]],r['von'][1]],h=r['titel'],t=r['text'],a=r['link'],u=r['url']) for r in json.load(open(R/'data/bezuege.json'))]
 J('book.json',dict(pages=pages,docs=out,refs=refs)); J('text.json',txt)
+VV=json.load(open(R/'data/vv.json')) if (R/'data/vv.json').exists() else {}
+for k in('persons','places','orgs'):
+    for x in REG[k]:
+        x['at']=[[PI[a],l] for a,l in x['at']]
+        if x['id'] in VV: x['vv']=VV[x['id']]
+J('register.json',{k:REG[k] for k in('persons','places','orgs')})
+for f in('names.jsonl','dates.jsonl'): shutil.copy(R/'data'/f,D/f)
 T=[]
 for p in P:
     if p['lines']: T.append(f"=== {p['label']} ===\n"+'\n'.join(l['t'] for l in p['lines'] if l['k']!='p'))

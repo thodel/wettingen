@@ -1,0 +1,29 @@
+{
+ "LOC": {
+  "Opus": 7300,
+  "nur Opus": 1979,
+  "andere Klasse": 2430,
+  "auch Tagger": 2891,
+  "Tagger": 4593,
+  "nur Tagger": 971,
+  "nur Tagger, sicher": 434
+ },
+ "PER": {
+  "Opus": 10264,
+  "nur Opus": 1838,
+  "auch Tagger": 8069,
+  "andere Klasse": 357,
+  "Tagger": 9564,
+  "nur Tagger": 1011,
+  "nur Tagger, sicher": 429
+ },
+ "ORG": {
+  "Opus": 3726,
+  "nur Opus": 1166,
+  "andere Klasse": 861,
+  "auch Tagger": 1699,
+  "Tagger": 2045,
+  "nur Tagger": 158,
+  "nur Tagger, sicher": 55
+ }
+}

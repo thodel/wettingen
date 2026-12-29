@@ -1,0 +1,959 @@
+{"q": "Mehrerau", "kind": "Gebäude", "name": "Kloster Mehrerau", "gde": "Bregenz", "land": "AT", "grade": "sicher"}
+{"q": "Wettingen", "kind": "Siedlung", "name": "Wettingen", "gde": "Wettingen", "land": "AG", "grade": "sicher"}
+{"q": "Basel", "kind": "Siedlung", "name": "Basel", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Zürich", "kind": "Siedlung", "name": "Zürich", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Bistum Trier", "kind": "Bistum", "name": "Bistum Trier", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Pfaffnau", "kind": "Siedlung", "name": "Pfaffnau", "gde": "Pfaffnau", "land": "LU", "grade": "sicher"}
+{"q": "Kanton Luzern", "kind": "Region", "name": "Kanton Luzern", "gde": "", "land": "LU", "grade": "sicher"}
+{"q": "Paris", "kind": "Siedlung", "name": "Paris", "gde": "Paris", "land": "FR", "grade": "sicher"}
+{"q": "Gnadenthal", "kind": "Gebäude", "name": "Kloster Gnadenthal", "gde": "Niederwil", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Dietikon", "kind": "Siedlung", "name": "Dietikon", "gde": "Dietikon", "land": "ZH", "grade": "sicher"}
+{"q": "Magdenau", "kind": "Gebäude", "name": "Kloster Magdenau", "gde": "Degersheim", "land": "SG", "grade": "sicher"}
+{"q": "Wettingerhaus Zürich", "kind": "Gebäude", "name": "Wettingerhaus", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Bistum Konstanz", "kind": "Bistum", "name": "Bistum Konstanz", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Uri", "kind": "Region", "name": "Uri", "gde": "", "land": "UR", "grade": "sicher"}
+{"q": "Schwyz", "kind": "Region", "name": "Schwyz", "gde": "", "land": "SZ", "grade": "sicher"}
+{"q": "Unterwalden", "kind": "Region", "name": "Unterwalden", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Österreich", "kind": "Land", "name": "Österreich", "gde": "", "land": "AT", "grade": "sicher"}
+{"q": "Böhmen", "kind": "Land", "name": "Böhmen", "gde": "", "land": "CZ", "grade": "sicher"}
+{"q": "Luxemburg", "kind": "Land", "name": "Luxemburg", "gde": "", "land": "LU", "grade": "sicher"}
+{"q": "Ungarn", "kind": "Land", "name": "Ungarn", "gde": "", "land": "HU", "grade": "sicher"}
+{"q": "Veroli", "kind": "Siedlung", "name": "Veroli", "gde": "Veroli", "land": "IT", "grade": "sicher"}
+{"q": "Lägern", "kind": "Flur", "name": "Lägern", "gde": "", "land": "AG", "grade": "sicher"}
+{"q": "Baden", "kind": "Siedlung", "name": "Baden", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Tägerhard", "kind": "Flur", "name": "Tägerhard", "gde": "Wettingen", "land": "AG", "grade": "sicher"}
+{"q": "Neuenhof", "kind": "Siedlung", "name": "Neuenhof", "gde": "Neuenhof", "land": "AG", "grade": "sicher"}
+{"q": "Killwangen", "kind": "Siedlung", "name": "Killwangen", "gde": "Killwangen", "land": "AG", "grade": "sicher"}
+{"q": "Aesch", "kind": "Siedlung", "name": "Aesch", "gde": "Aesch", "land": "LU", "grade": "unsicher"}
+{"q": "Fislisbach", "kind": "Siedlung", "name": "Fislisbach", "gde": "Fislisbach", "land": "AG", "grade": "sicher"}
+{"q": "Badberg", "kind": "Flur", "name": "Badberg", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Brunau", "kind": "Flur", "name": "Brunau", "gde": "Dietikon", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Egelsee", "kind": "Gewässer", "name": "Egelsee", "gde": "Bergdietikon", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Schönenberg", "kind": "Siedlung", "name": "Schönenberg", "gde": "Bergdietikon", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Eichholz", "kind": "Siedlung", "name": "Eichholz", "gde": "Bergdietikon", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Schönenwerd", "kind": "Gebäude", "name": "Burg Schönenwerd", "gde": "Dietikon", "land": "ZH", "grade": "sicher"}
+{"q": "Oberndorf", "kind": "Siedlung", "name": "Oberndorf", "gde": "Dietikon", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Urdorf", "kind": "Siedlung", "name": "Urdorf", "gde": "Urdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Spreitenbach", "kind": "Siedlung", "name": "Spreitenbach", "gde": "Spreitenbach", "land": "AG", "grade": "sicher"}
+{"q": "Werd", "kind": "Flur", "name": "Werd", "gde": "Dietikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Wil", "kind": "Siedlung", "name": "Wil", "gde": "Spreitenbach", "land": "AG", "grade": "unsicher"}
+{"q": "Mühlehalde", "kind": "Flur", "name": "Mühlehalde", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Kindhausen", "kind": "Siedlung", "name": "Kindhausen", "gde": "Bergdietikon", "land": "AG", "grade": "sicher"}
+{"q": "Schlieren", "kind": "Siedlung", "name": "Schlieren", "gde": "Schlieren", "land": "ZH", "grade": "sicher"}
+{"q": "Hofmatten", "kind": "Flur", "name": "Hofmatten", "gde": "Schlieren", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Thalwil", "kind": "Siedlung", "name": "Thalwil", "gde": "Thalwil", "land": "ZH", "grade": "sicher"}
+{"q": "Halde", "kind": "Flur", "name": "Halde", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Weier", "kind": "Flur", "name": "Weier", "gde": "Thalwil", "land": "ZH", "grade": "unsicher"}
+{"q": "Langnau am Albis", "kind": "Siedlung", "name": "Langnau am Albis", "gde": "Langnau am Albis", "land": "ZH", "grade": "sicher"}
+{"q": "Oberrieden", "kind": "Siedlung", "name": "Oberrieden", "gde": "Oberrieden", "land": "ZH", "grade": "sicher"}
+{"q": "Meilen", "kind": "Siedlung", "name": "Meilen", "gde": "Meilen", "land": "ZH", "grade": "sicher"}
+{"q": "Wurmsbach", "kind": "Gebäude", "name": "Kloster Wurmsbach", "gde": "Rapperswil-Jona", "land": "SG", "grade": "sicher"}
+{"q": "Haus zum Rosen", "kind": "Gebäude", "name": "Haus zum Rosen", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Untere Zäune", "kind": "Flur", "name": "Untere Zäune", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Hofhalde", "kind": "Flur", "name": "Hofhalde", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Haus zum Bart", "kind": "Gebäude", "name": "Haus zum Bart", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Mehrere Stadt", "kind": "Siedlung", "name": "Mehrere Stadt", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Zürichberg", "kind": "Flur", "name": "Zürichberg", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Wipkingen", "kind": "Siedlung", "name": "Wipkingen", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Riesbach", "kind": "Siedlung", "name": "Riesbach", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Höngg", "kind": "Siedlung", "name": "Höngg", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Watt", "kind": "Siedlung", "name": "Watt", "gde": "Regensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Adlikon", "kind": "Siedlung", "name": "Adlikon", "gde": "Regensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Regensdorf", "kind": "Siedlung", "name": "Regensdorf", "gde": "Regensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Seeholz", "kind": "Flur", "name": "Seeholz", "gde": "Regensdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Rüti", "kind": "Gebäude", "name": "Kloster Rüti", "gde": "Rüti", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Meierholz", "kind": "Flur", "name": "Meierholz", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Ennetwies", "kind": "Flur", "name": "Ennetwies", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Kirchhalde", "kind": "Flur", "name": "Kirchhalde", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Moos", "kind": "Flur", "name": "Moos", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Bächli", "kind": "Flur", "name": "Bächli", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Alter Weingarten", "kind": "Flur", "name": "Alter Weingarten", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Letten", "kind": "Flur", "name": "Letten", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Hard", "kind": "Flur", "name": "Hard", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Niederhasli", "kind": "Siedlung", "name": "Niederhasli", "gde": "Niederhasli", "land": "ZH", "grade": "sicher"}
+{"q": "Würenlos", "kind": "Siedlung", "name": "Würenlos", "gde": "Würenlos", "land": "AG", "grade": "sicher"}
+{"q": "Engstringen", "kind": "Siedlung", "name": "Unterengstringen", "gde": "Unterengstringen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Affoltern", "kind": "Siedlung", "name": "Affoltern", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Unteraffoltern", "kind": "Siedlung", "name": "Unteraffoltern", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Oberaffoltern", "kind": "Siedlung", "name": "Oberaffoltern", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Hochfelden", "kind": "Siedlung", "name": "Hochfelden", "gde": "Hochfelden", "land": "ZH", "grade": "sicher"}
+{"q": "Strassberg", "kind": "Siedlung", "name": "Strassberg", "gde": "Hochfelden", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Eglisau", "kind": "Siedlung", "name": "Eglisau", "gde": "Eglisau", "land": "ZH", "grade": "sicher"}
+{"q": "Tengen", "kind": "Siedlung", "name": "Tengen", "gde": "Tengen", "land": "DE", "grade": "sicher"}
+{"q": "Höri", "kind": "Siedlung", "name": "Höri", "gde": "Höri", "land": "ZH", "grade": "sicher"}
+{"q": "Endhöri", "kind": "Siedlung", "name": "Endhöri", "gde": "Höri", "land": "ZH", "grade": "sicher"}
+{"q": "Rafz", "kind": "Siedlung", "name": "Rafz", "gde": "Rafz", "land": "ZH", "grade": "sicher"}
+{"q": "Kloten", "kind": "Siedlung", "name": "Kloten", "gde": "Kloten", "land": "ZH", "grade": "sicher"}
+{"q": "Kempfhof", "kind": "Siedlung", "name": "Kempfhof", "gde": "Würenlos", "land": "AG", "grade": "sicher"}
+{"q": "Otelfingen", "kind": "Siedlung", "name": "Otelfingen", "gde": "Otelfingen", "land": "ZH", "grade": "sicher"}
+{"q": "Dänikon", "kind": "Siedlung", "name": "Dänikon", "gde": "Dänikon", "land": "ZH", "grade": "sicher"}
+{"q": "Dättwil", "kind": "Siedlung", "name": "Dättwil", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Hornberg", "kind": "Gebäude", "name": "Hornberg", "gde": "Basel", "land": "BS", "grade": "unsicher"}
+{"q": "Riehen", "kind": "Siedlung", "name": "Riehen", "gde": "Riehen", "land": "BS", "grade": "sicher"}
+{"q": "Rötteln", "kind": "Siedlung", "name": "Rötteln", "gde": "Lörrach", "land": "DE", "grade": "sicher"}
+{"q": "Brüel", "kind": "Flur", "name": "Brüel", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Rheinfelden", "kind": "Siedlung", "name": "Rheinfelden", "gde": "Rheinfelden", "land": "AG", "grade": "sicher"}
+{"q": "Weil am Rhein", "kind": "Siedlung", "name": "Weil am Rhein", "gde": "Weil am Rhein", "land": "DE", "grade": "sicher"}
+{"q": "Wintersweiler", "kind": "Siedlung", "name": "Wintersweiler", "gde": "Efringen-Kirchen", "land": "DE", "grade": "sicher"}
+{"q": "Kirchen", "kind": "Siedlung", "name": "Kirchen", "gde": "Efringen-Kirchen", "land": "DE", "grade": "sicher"}
+{"q": "Huttingen", "kind": "Siedlung", "name": "Huttingen", "gde": "Efringen-Kirchen", "land": "DE", "grade": "sicher"}
+{"q": "Fischingen", "kind": "Siedlung", "name": "Fischingen", "gde": "Fischingen", "land": "DE", "grade": "sicher"}
+{"q": "Bamlach", "kind": "Siedlung", "name": "Bamlach", "gde": "Bad Bellingen", "land": "DE", "grade": "sicher"}
+{"q": "Haltingen", "kind": "Siedlung", "name": "Haltingen", "gde": "Weil am Rhein", "land": "DE", "grade": "sicher"}
+{"q": "Blansingen", "kind": "Siedlung", "name": "Blansingen", "gde": "Efringen-Kirchen", "land": "DE", "grade": "sicher"}
+{"q": "Metzerlen", "kind": "Siedlung", "name": "Metzerlen", "gde": "Metzerlen-Mariastein", "land": "SO", "grade": "sicher"}
+{"q": "Kaiserstuhl", "kind": "Siedlung", "name": "Kaiserstuhl", "gde": "Zurzach", "land": "AG", "grade": "sicher"}
+{"q": "Niederdorf", "kind": "Siedlung", "name": "Niederdorf", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Katzensee", "kind": "Gewässer", "name": "Katzensee", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Restelberg", "kind": "Flur", "name": "Restelberg", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Bassersdorf", "kind": "Siedlung", "name": "Bassersdorf", "gde": "Bassersdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Wettinger Berg", "kind": "Flur", "name": "Wettinger Berg", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Scharten", "kind": "Flur", "name": "Scharten", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Boppelsen", "kind": "Siedlung", "name": "Boppelsen", "gde": "Boppelsen", "land": "ZH", "grade": "sicher"}
+{"q": "Geroldswil", "kind": "Siedlung", "name": "Geroldswil", "gde": "Geroldswil", "land": "ZH", "grade": "sicher"}
+{"q": "Glanzenberg", "kind": "Siedlung", "name": "Glanzenberg", "gde": "Unterengstringen", "land": "ZH", "grade": "sicher"}
+{"q": "Regensberg", "kind": "Siedlung", "name": "Regensberg", "gde": "Regensberg", "land": "ZH", "grade": "sicher"}
+{"q": "Buchhalden", "kind": "Flur", "name": "Buchhalden", "gde": "Boppelsen", "land": "ZH", "grade": "unsicher"}
+{"q": "Steinmaur", "kind": "Siedlung", "name": "Steinmaur", "gde": "Steinmaur", "land": "ZH", "grade": "sicher"}
+{"q": "Dielsdorf", "kind": "Siedlung", "name": "Dielsdorf", "gde": "Dielsdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Buchs", "kind": "Siedlung", "name": "Buchs", "gde": "Buchs", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Dachslern", "kind": "Siedlung", "name": "Dachsleren", "gde": "Schleinikon", "land": "ZH", "grade": "sicher"}
+{"q": "Werdenberg", "kind": "Siedlung", "name": "Werdenberg", "gde": "Grabs", "land": "SG", "grade": "sicher"}
+{"q": "Schöfflisdorf", "kind": "Siedlung", "name": "Schöfflisdorf", "gde": "Schöfflisdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Fisibach", "kind": "Siedlung", "name": "Fisibach", "gde": "Fisibach", "land": "AG", "grade": "sicher"}
+{"q": "Schleinikon", "kind": "Siedlung", "name": "Schleinikon", "gde": "Schleinikon", "land": "ZH", "grade": "sicher"}
+{"q": "Lengnau", "kind": "Siedlung", "name": "Lengnau", "gde": "Lengnau", "land": "AG", "grade": "sicher"}
+{"q": "Freienwil", "kind": "Siedlung", "name": "Freienwil", "gde": "Freienwil", "land": "AG", "grade": "sicher"}
+{"q": "Tegerfelden", "kind": "Siedlung", "name": "Tegerfelden", "gde": "Tegerfelden", "land": "AG", "grade": "sicher"}
+{"q": "Siggingen", "kind": "Siedlung", "name": "Siggingen", "gde": "Untersiggenthal", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Niederrohrdorf", "kind": "Siedlung", "name": "Niederrohrdorf", "gde": "Niederrohrdorf", "land": "AG", "grade": "sicher"}
+{"q": "Remetschwil", "kind": "Siedlung", "name": "Remetschwil", "gde": "Remetschwil", "land": "AG", "grade": "sicher"}
+{"q": "Staretschwil", "kind": "Siedlung", "name": "Staretschwil", "gde": "Oberrohrdorf", "land": "AG", "grade": "sicher"}
+{"q": "Stetten", "kind": "Siedlung", "name": "Stetten", "gde": "Lörrach", "land": "DE", "grade": "sicher"}
+{"q": "Sulz", "kind": "Siedlung", "name": "Sulz", "gde": "Laufenburg", "land": "AG", "grade": "unsicher"}
+{"q": "Bremgarten", "kind": "Siedlung", "name": "Bremgarten", "gde": "Bremgarten", "land": "AG", "grade": "sicher"}
+{"q": "Mellingen", "kind": "Siedlung", "name": "Mellingen", "gde": "Mellingen", "land": "AG", "grade": "sicher"}
+{"q": "Suhr", "kind": "Siedlung", "name": "Suhr", "gde": "Suhr", "land": "AG", "grade": "sicher"}
+{"q": "Hitzkirch", "kind": "Siedlung", "name": "Hitzkirch", "gde": "Hitzkirch", "land": "LU", "grade": "sicher"}
+{"q": "Rümlang", "kind": "Siedlung", "name": "Rümlang", "gde": "Rümlang", "land": "ZH", "grade": "sicher"}
+{"q": "Würenlingen", "kind": "Siedlung", "name": "Würenlingen", "gde": "Würenlingen", "land": "AG", "grade": "sicher"}
+{"q": "Villmergen", "kind": "Siedlung", "name": "Villmergen", "gde": "Villmergen", "land": "AG", "grade": "sicher"}
+{"q": "Baregg", "kind": "Flur", "name": "Baregg", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Wohlen", "kind": "Siedlung", "name": "Wohlen", "gde": "Wohlen", "land": "AG", "grade": "sicher"}
+{"q": "Dintikon", "kind": "Siedlung", "name": "Dintikon", "gde": "Dintikon", "land": "AG", "grade": "sicher"}
+{"q": "Schongau", "kind": "Siedlung", "name": "Schongau", "gde": "Schongau", "land": "LU", "grade": "sicher"}
+{"q": "Mosen", "kind": "Siedlung", "name": "Mosen", "gde": "Hitzkirch", "land": "LU", "grade": "sicher"}
+{"q": "Grafschaft Baden", "kind": "Region", "name": "Grafschaft Baden", "gde": "", "land": "AG", "grade": "sicher"}
+{"q": "Niederes Schloss Baden", "kind": "Gebäude", "name": "Landvogteischloss Baden", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Geissberg", "kind": "Flur", "name": "Geissberg", "gde": "Ennetbaden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hasel", "kind": "Flur", "name": "Hasel", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Schadenmühle", "kind": "Gebäude", "name": "Schadenmühle", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Haus zum Schlüssel", "kind": "Gebäude", "name": "Haus zum Schlüssel", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Wettinger Feld", "kind": "Flur", "name": "Wettinger Feld", "gde": "Wettingen", "land": "AG", "grade": "sicher"}
+{"q": "Tagelswangen", "kind": "Siedlung", "name": "Tagelswangen", "gde": "Lindau", "land": "ZH", "grade": "sicher"}
+{"q": "March", "kind": "Region", "name": "March", "gde": "", "land": "SZ", "grade": "sicher"}
+{"q": "Sünikon", "kind": "Siedlung", "name": "Sünikon", "gde": "Steinmaur", "land": "ZH", "grade": "sicher"}
+{"q": "Nänikon", "kind": "Siedlung", "name": "Nänikon", "gde": "Uster", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Döttingen", "kind": "Siedlung", "name": "Döttingen", "gde": "Döttingen", "land": "AG", "grade": "sicher"}
+{"q": "Klingnau", "kind": "Siedlung", "name": "Klingnau", "gde": "Klingnau", "land": "AG", "grade": "sicher"}
+{"q": "Grossbasel", "kind": "Siedlung", "name": "Grossbasel", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Rindermarkt", "kind": "Flur", "name": "Rindermarkt", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Birs", "kind": "Gewässer", "name": "Birs", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Kleinbasel", "kind": "Siedlung", "name": "Kleinbasel", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Schleife", "kind": "Gebäude", "name": "Schleife", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus Kilchen", "kind": "Gebäude", "name": "Haus Kilchen", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus Grünegg", "kind": "Gebäude", "name": "Haus Grünegg", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum Goldenen Rad", "kind": "Gebäude", "name": "Haus zum Goldenen Rad", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus Lenzburg", "kind": "Gebäude", "name": "Haus Lenzburg", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum König", "kind": "Gebäude", "name": "Haus zum König", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum Goldenen Löwen", "kind": "Gebäude", "name": "Haus zum Goldenen Löwen", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "St. Theodorstor", "kind": "Gebäude", "name": "Riehentor (St. Theodorstor)", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Weil", "kind": "Siedlung", "name": "Weil am Rhein", "gde": "Weil am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Rheingasse", "kind": "Flur", "name": "Rheingasse", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Troja", "kind": "Siedlung", "name": "Troja", "gde": "Çanakkale", "land": "TR", "grade": "unsicher"}
+{"q": "Rom", "kind": "Siedlung", "name": "Rom", "gde": "Rom", "land": "IT", "grade": "sicher"}
+{"q": "Schwaben", "kind": "Region", "name": "Schwaben", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Italien", "kind": "Land", "name": "Italien", "gde": "", "land": "IT", "grade": "sicher"}
+{"q": "Deutschland", "kind": "Land", "name": "Deutschland", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Hakeldama", "kind": "Flur", "name": "Hakeldama", "gde": "Jerusalem", "land": "IL", "grade": "sicher"}
+{"q": "Bosnien", "kind": "Bistum", "name": "Bosnien", "gde": "", "land": "BA", "grade": "wahrscheinlich"}
+{"q": "Konstanz", "kind": "Siedlung", "name": "Konstanz", "gde": "Konstanz", "land": "DE", "grade": "sicher"}
+{"q": "Caesarea", "kind": "Bistum", "name": "Caesarea", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Tripolis", "kind": "Bistum", "name": "Tripolis", "gde": "Tripoli", "land": "LB", "grade": "wahrscheinlich"}
+{"q": "Augsburg", "kind": "Bistum", "name": "Augsburg", "gde": "Augsburg", "land": "DE", "grade": "sicher"}
+{"q": "Reichenau", "kind": "Siedlung", "name": "Reichenau", "gde": "Reichenau", "land": "DE", "grade": "sicher"}
+{"q": "Mühlberg", "kind": "Gebäude", "name": "Müllberg", "gde": "Raperswilen", "land": "TG", "grade": "wahrscheinlich"}
+{"q": "Sabina", "kind": "Bistum", "name": "Sabina", "gde": "", "land": "IT", "grade": "sicher"}
+{"q": "Tusculum", "kind": "Bistum", "name": "Tusculum (Frascati)", "gde": "Frascati", "land": "IT", "grade": "sicher"}
+{"q": "Lateran", "kind": "Gebäude", "name": "Lateran", "gde": "Rom", "land": "IT", "grade": "sicher"}
+{"q": "Rüfenach", "kind": "Siedlung", "name": "Rüfenach", "gde": "Rüfenach", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Heitersberg", "kind": "Flur", "name": "Heitersberg", "gde": "Spreitenbach", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Porto", "kind": "Bistum", "name": "Porto", "gde": "Fiumicino", "land": "IT", "grade": "sicher"}
+{"q": "Santa Rufina", "kind": "Bistum", "name": "Santa Rufina", "gde": "Rom", "land": "IT", "grade": "sicher"}
+{"q": "Albano", "kind": "Bistum", "name": "Albano", "gde": "Albano Laziale", "land": "IT", "grade": "sicher"}
+{"q": "Lyon", "kind": "Siedlung", "name": "Lyon", "gde": "Lyon", "land": "FR", "grade": "sicher"}
+{"q": "Mainz", "kind": "Bistum", "name": "Mainz", "gde": "Mainz", "land": "DE", "grade": "sicher"}
+{"q": "Besançon", "kind": "Bistum", "name": "Besançon", "gde": "Besançon", "land": "FR", "grade": "sicher"}
+{"q": "Kirchenprovinz Mainz", "kind": "Bistum", "name": "Kirchenprovinz Mainz", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Kirchenprovinz Besançon", "kind": "Bistum", "name": "Kirchenprovinz Besançon", "gde": "", "land": "FR", "grade": "sicher"}
+{"q": "Perugia", "kind": "Siedlung", "name": "Perugia", "gde": "Perugia", "land": "IT", "grade": "sicher"}
+{"q": "Avignon", "kind": "Siedlung", "name": "Avignon", "gde": "Avignon", "land": "FR", "grade": "sicher"}
+{"q": "Maulburg", "kind": "Siedlung", "name": "Maulburg", "gde": "Maulburg", "land": "DE", "grade": "sicher"}
+{"q": "Bologna", "kind": "Siedlung", "name": "Bologna", "gde": "Bologna", "land": "IT", "grade": "sicher"}
+{"q": "Bayern", "kind": "Region", "name": "Bayern", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Esslingen", "kind": "Siedlung", "name": "Esslingen am Neckar", "gde": "Esslingen am Neckar", "land": "DE", "grade": "sicher"}
+{"q": "Hagenau", "kind": "Siedlung", "name": "Haguenau", "gde": "Haguenau", "land": "FR", "grade": "sicher"}
+{"q": "Steiermark", "kind": "Region", "name": "Steiermark", "gde": "", "land": "AT", "grade": "sicher"}
+{"q": "Kärnten", "kind": "Region", "name": "Kärnten", "gde": "", "land": "AT", "grade": "sicher"}
+{"q": "Brugg", "kind": "Siedlung", "name": "Brugg", "gde": "Brugg", "land": "AG", "grade": "sicher"}
+{"q": "Sust", "kind": "Gebäude", "name": "Sust", "gde": "Silenen", "land": "UR", "grade": "wahrscheinlich"}
+{"q": "Silenen", "kind": "Siedlung", "name": "Silenen", "gde": "Silenen", "land": "UR", "grade": "sicher"}
+{"q": "Dalmatien", "kind": "Region", "name": "Dalmatien", "gde": "", "land": "HR", "grade": "sicher"}
+{"q": "Kroatien", "kind": "Land", "name": "Kroatien", "gde": "", "land": "HR", "grade": "sicher"}
+{"q": "Sachsen", "kind": "Region", "name": "Sachsen", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Mähren", "kind": "Region", "name": "Mähren", "gde": "", "land": "CZ", "grade": "sicher"}
+{"q": "Oppeln", "kind": "Siedlung", "name": "Opole", "gde": "Opole", "land": "PL", "grade": "sicher"}
+{"q": "Brieg", "kind": "Siedlung", "name": "Brzeg", "gde": "Brzeg", "land": "PL", "grade": "sicher"}
+{"q": "Liegnitz", "kind": "Siedlung", "name": "Legnica", "gde": "Legnica", "land": "PL", "grade": "sicher"}
+{"q": "Litauen", "kind": "Land", "name": "Litauen", "gde": "", "land": "LT", "grade": "sicher"}
+{"q": "Prag", "kind": "Siedlung", "name": "Praha", "gde": "Praha", "land": "CZ", "grade": "sicher"}
+{"q": "Speyer", "kind": "Bistum", "name": "Bistum Speyer", "gde": "Speyer", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Bamberg", "kind": "Bistum", "name": "Bistum Bamberg", "gde": "Bamberg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Brandenburg", "kind": "Region", "name": "Brandenburg", "gde": "", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Heiliges Römisches Reich", "kind": "Land", "name": "Heiliges Römisches Reich", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Bratislava", "kind": "Siedlung", "name": "Bratislava", "gde": "Bratislava", "land": "SK", "grade": "sicher"}
+{"q": "Krain", "kind": "Region", "name": "Krain", "gde": "", "land": "SI", "grade": "sicher"}
+{"q": "Windische Mark", "kind": "Region", "name": "Windische Mark", "gde": "", "land": "SI", "grade": "sicher"}
+{"q": "Pordenone", "kind": "Siedlung", "name": "Pordenone", "gde": "Pordenone", "land": "IT", "grade": "sicher"}
+{"q": "Habsburg", "kind": "Siedlung", "name": "Habsburg", "gde": "Habsburg", "land": "AG", "grade": "sicher"}
+{"q": "Tirol", "kind": "Region", "name": "Tirol", "gde": "", "land": "AT", "grade": "sicher"}
+{"q": "Pfirt", "kind": "Siedlung", "name": "Ferrette", "gde": "Ferrette", "land": "FR", "grade": "sicher"}
+{"q": "Kyburg", "kind": "Siedlung", "name": "Kyburg", "gde": "Illnau-Effretikon", "land": "ZH", "grade": "sicher"}
+{"q": "Burgau", "kind": "Siedlung", "name": "Burgau", "gde": "Burgau", "land": "DE", "grade": "sicher"}
+{"q": "Elsass", "kind": "Region", "name": "Elsass", "gde": "", "land": "FR", "grade": "sicher"}
+{"q": "Passau", "kind": "Bistum", "name": "Bistum Passau", "gde": "Passau", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Aargau", "kind": "Region", "name": "Aargau", "gde": "", "land": "AG", "grade": "sicher"}
+{"q": "Thurgau", "kind": "Region", "name": "Thurgau", "gde": "", "land": "TG", "grade": "sicher"}
+{"q": "Wien", "kind": "Siedlung", "name": "Wien", "gde": "Wien", "land": "AT", "grade": "sicher"}
+{"q": "Schaffhausen", "kind": "Siedlung", "name": "Schaffhausen", "gde": "Schaffhausen", "land": "SH", "grade": "sicher"}
+{"q": "Burgund", "kind": "Region", "name": "Burgund", "gde": "", "land": "", "grade": "wahrscheinlich"}
+{"q": "Brabant", "kind": "Region", "name": "Brabant", "gde": "", "land": "BE", "grade": "sicher"}
+{"q": "Geldern", "kind": "Region", "name": "Gelderland", "gde": "", "land": "NL", "grade": "sicher"}
+{"q": "Flandern", "kind": "Region", "name": "Flandern", "gde": "", "land": "BE", "grade": "sicher"}
+{"q": "Antwerpen", "kind": "Siedlung", "name": "Antwerpen", "gde": "Antwerpen", "land": "BE", "grade": "sicher"}
+{"q": "England", "kind": "Land", "name": "England", "gde": "", "land": "GB", "grade": "sicher"}
+{"q": "Lombardei", "kind": "Region", "name": "Lombardei", "gde": "", "land": "IT", "grade": "sicher"}
+{"q": "Cîteaux", "kind": "Gebäude", "name": "Abbaye de Cîteaux", "gde": "Saint-Nicolas-lès-Cîteaux", "land": "FR", "grade": "sicher"}
+{"q": "Kea", "kind": "Region", "name": "Kea", "gde": "Kea", "land": "GR", "grade": "unsicher"}
+{"q": "Bistum Chieti", "kind": "Bistum", "name": "Bistum Chieti", "gde": "Chieti", "land": "IT", "grade": "sicher"}
+{"q": "Tivoli", "kind": "Siedlung", "name": "Tivoli", "gde": "Tivoli", "land": "IT", "grade": "sicher"}
+{"q": "Neapel", "kind": "Siedlung", "name": "Napoli", "gde": "Napoli", "land": "IT", "grade": "sicher"}
+{"q": "Bistum Chalon-sur-Saône", "kind": "Bistum", "name": "Bistum Chalon-sur-Saône", "gde": "Chalon-sur-Saône", "land": "FR", "grade": "sicher"}
+{"q": "Oberdeutschland", "kind": "Region", "name": "Oberdeutschland", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Bern", "kind": "Siedlung", "name": "Bern", "gde": "Bern", "land": "BE", "grade": "sicher"}
+{"q": "Oetwil an der Limmat", "kind": "Siedlung", "name": "Oetwil an der Limmat", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "sicher"}
+{"q": "Kreuz", "kind": "Flur", "name": "Kreuz", "gde": "Wettingen", "land": "AG", "grade": "unsicher"}
+{"q": "Unter den Reben", "kind": "Flur", "name": "Unter den Reben", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Busenberg", "kind": "Flur", "name": "Busenberg", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Brühl", "kind": "Flur", "name": "Brühl", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Samlung", "kind": "Flur", "name": "Samlung", "gde": "Wettingen", "land": "AG", "grade": "unsicher"}
+{"q": "Au", "kind": "Flur", "name": "Au", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Obere Wiesen", "kind": "Flur", "name": "Obere Wiesen", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Herrenbrühl", "kind": "Flur", "name": "Herrenbrühl", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Sulperg", "kind": "Flur", "name": "Sulperg", "gde": "Wettingen", "land": "AG", "grade": "sicher"}
+{"q": "Altenburg", "kind": "Flur", "name": "Altenburg", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Rote Trotte", "kind": "Gebäude", "name": "Rote Trotte", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Steinensteg", "kind": "Flur", "name": "Steinensteg", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Rosswiesen", "kind": "Flur", "name": "Rosswiesen", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Herteren", "kind": "Flur", "name": "Herteren", "gde": "Wettingen", "land": "AG", "grade": "sicher"}
+{"q": "Obere Wiese", "kind": "Flur", "name": "Obere Wiese", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Rossmatten", "kind": "Flur", "name": "Rossmatten", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Runggwiese", "kind": "Flur", "name": "Runggwiese", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Radacker", "kind": "Flur", "name": "Radacker", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hofgasse", "kind": "Flur", "name": "Hofgasse", "gde": "Wettingen", "land": "AG", "grade": "unsicher"}
+{"q": "Geisshof", "kind": "Gebäude", "name": "Geisshof", "gde": "Wettingen", "land": "AG", "grade": "unsicher"}
+{"q": "Eichacker", "kind": "Flur", "name": "Eichacker", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Dillingen", "kind": "Siedlung", "name": "Dillingen an der Donau", "gde": "Dillingen an der Donau", "land": "DE", "grade": "sicher"}
+{"q": "Strättligen", "kind": "Siedlung", "name": "Strättligen", "gde": "Thun", "land": "BE", "grade": "sicher"}
+{"q": "Schänis", "kind": "Siedlung", "name": "Schänis", "gde": "Schänis", "land": "SG", "grade": "wahrscheinlich"}
+{"q": "Salem", "kind": "Gebäude", "name": "Kloster Salem", "gde": "Salem", "land": "DE", "grade": "sicher"}
+{"q": "Anagni", "kind": "Siedlung", "name": "Anagni", "gde": "Anagni", "land": "IT", "grade": "sicher"}
+{"q": "Meersburg", "kind": "Siedlung", "name": "Meersburg", "gde": "Meersburg", "land": "DE", "grade": "sicher"}
+{"q": "Guggenfluh", "kind": "Flur", "name": "Guggenfluh", "gde": "Killwangen", "land": "AG", "grade": "unsicher"}
+{"q": "Selnau", "kind": "Gebäude", "name": "Selnau (Kloster)", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Limmat", "kind": "Gewässer", "name": "Limmat", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Brugbach", "kind": "Gewässer", "name": "Brugbach", "gde": "", "land": "AG", "grade": "unsicher"}
+{"q": "Riedbach", "kind": "Gewässer", "name": "Riedbach", "gde": "", "land": "AG", "grade": "unsicher"}
+{"q": "Nussbaumen", "kind": "Siedlung", "name": "Nussbaumen", "gde": "Obersiggenthal", "land": "AG", "grade": "sicher"}
+{"q": "Kirchdorf", "kind": "Siedlung", "name": "Kirchdorf", "gde": "Obersiggenthal", "land": "AG", "grade": "sicher"}
+{"q": "Ehrendingen", "kind": "Siedlung", "name": "Ehrendingen", "gde": "Ehrendingen", "land": "AG", "grade": "sicher"}
+{"q": "Schwarzwald", "kind": "Region", "name": "Schwarzwald", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Goldbach", "kind": "Siedlung", "name": "Goldbach", "gde": "Küsnacht", "land": "ZH", "grade": "unsicher"}
+{"q": "Schennisser", "kind": "unklar", "name": "Schennisser", "gde": "", "land": "AG", "grade": "unsicher"}
+{"q": "Gebenstorf", "kind": "Siedlung", "name": "Gebenstorf", "gde": "Gebenstorf", "land": "AG", "grade": "sicher"}
+{"q": "Rohrdorf", "kind": "Siedlung", "name": "Oberrohrdorf", "gde": "Oberrohrdorf", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Luzern", "kind": "Siedlung", "name": "Luzern", "gde": "Luzern", "land": "LU", "grade": "sicher"}
+{"q": "Nidwalden", "kind": "Region", "name": "Nidwalden", "gde": "", "land": "NW", "grade": "sicher"}
+{"q": "Zug", "kind": "Siedlung", "name": "Zug", "gde": "Zug", "land": "ZG", "grade": "sicher"}
+{"q": "Glarus", "kind": "Region", "name": "Glarus", "gde": "", "land": "GL", "grade": "sicher"}
+{"q": "Ennetbaden", "kind": "Siedlung", "name": "Ennetbaden", "gde": "Ennetbaden", "land": "AG", "grade": "sicher"}
+{"q": "Fahr Wettingen", "kind": "Gebäude", "name": "Fahr Wettingen", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Siggenamt", "kind": "Region", "name": "Siggenamt", "gde": "", "land": "AG", "grade": "sicher"}
+{"q": "Kappel", "kind": "Siedlung", "name": "Kappel am Albis", "gde": "Kappel am Albis", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Schönbrotsgut", "kind": "Flur", "name": "Schönbrotsgut", "gde": "Lengnau", "land": "AG", "grade": "unsicher"}
+{"q": "Säckingen", "kind": "Siedlung", "name": "Bad Säckingen", "gde": "Bad Säckingen", "land": "DE", "grade": "sicher"}
+{"q": "Rottweil", "kind": "Siedlung", "name": "Rottweil", "gde": "Rottweil", "land": "DE", "grade": "sicher"}
+{"q": "Rüdler", "kind": "unklar", "name": "Rüdler", "gde": "Neuenhof", "land": "AG", "grade": "unsicher"}
+{"q": "Herrschaft Baden", "kind": "Region", "name": "Herrschaft Baden", "gde": "", "land": "AG", "grade": "sicher"}
+{"q": "Strassburg", "kind": "Siedlung", "name": "Strasbourg", "gde": "Strasbourg", "land": "FR", "grade": "sicher"}
+{"q": "Nieder-Eichholz", "kind": "Flur", "name": "Nieder-Eichholz", "gde": "Dietikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Niederurdorf", "kind": "Siedlung", "name": "Niederurdorf", "gde": "Urdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Altstetten", "kind": "Siedlung", "name": "Altstetten", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Baltenschwil", "kind": "Siedlung", "name": "Baltenschwil", "gde": "Bergdietikon", "land": "AG", "grade": "sicher"}
+{"q": "Moutier-Grandval", "kind": "Gebäude", "name": "Moutier-Grandval (Kloster)", "gde": "Moutier", "land": "JU", "grade": "sicher"}
+{"q": "Embrach", "kind": "Siedlung", "name": "Embrach", "gde": "Embrach", "land": "ZH", "grade": "sicher"}
+{"q": "Corbigny", "kind": "Siedlung", "name": "Corbigny", "gde": "Corbigny", "land": "FR", "grade": "wahrscheinlich"}
+{"q": "Rapperswil", "kind": "Siedlung", "name": "Rapperswil", "gde": "Rapperswil-Jona", "land": "SG", "grade": "sicher"}
+{"q": "Saint-Imier", "kind": "Siedlung", "name": "Saint-Imier", "gde": "Saint-Imier", "land": "BE", "grade": "wahrscheinlich"}
+{"q": "Oberurdorf", "kind": "Siedlung", "name": "Oberurdorf", "gde": "Urdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Windisch", "kind": "Siedlung", "name": "Windisch", "gde": "Windisch", "land": "AG", "grade": "sicher"}
+{"q": "Meyenheim", "kind": "Siedlung", "name": "Meyenheim", "gde": "Meyenheim", "land": "FR", "grade": "sicher"}
+{"q": "Brunnau", "kind": "Flur", "name": "Brunau", "gde": "Dietikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Weiningen", "kind": "Siedlung", "name": "Weiningen", "gde": "Weiningen", "land": "ZH", "grade": "sicher"}
+{"q": "Dällikon", "kind": "Siedlung", "name": "Dällikon", "gde": "Dällikon", "land": "ZH", "grade": "sicher"}
+{"q": "Fahr", "kind": "Gebäude", "name": "Kloster Fahr", "gde": "Würenlos", "land": "AG", "grade": "sicher"}
+{"q": "Honeret", "kind": "Flur", "name": "Honeret", "gde": "Dietikon", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Muri", "kind": "Siedlung", "name": "Muri", "gde": "Muri", "land": "AG", "grade": "sicher"}
+{"q": "Hermetschwil", "kind": "Siedlung", "name": "Hermetschwil", "gde": "Bremgarten", "land": "AG", "grade": "sicher"}
+{"q": "Reppisch", "kind": "Gewässer", "name": "Reppisch", "gde": "", "land": "ZH", "grade": "sicher"}
+{"q": "Zofingen", "kind": "Siedlung", "name": "Zofingen", "gde": "Zofingen", "land": "AG", "grade": "sicher"}
+{"q": "Schäflibach", "kind": "Gewässer", "name": "Schäflibach", "gde": "Dietikon", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Bernold", "kind": "Flur", "name": "Bernold", "gde": "Spreitenbach", "land": "AG", "grade": "unsicher"}
+{"q": "Gwinden", "kind": "Siedlung", "name": "Gwinden", "gde": "Bergdietikon", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Rheinau", "kind": "Siedlung", "name": "Rheinau", "gde": "Rheinau", "land": "ZH", "grade": "sicher"}
+{"q": "Hochwald", "kind": "Siedlung", "name": "Hochwald", "gde": "Hochwald", "land": "SO", "grade": "unsicher"}
+{"q": "Mühlehalden", "kind": "Flur", "name": "Mühlehalden", "gde": "Urdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Loch", "kind": "Flur", "name": "Loch", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Mülihalden", "kind": "Flur", "name": "Mülihalden", "gde": "Urdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Holenstrass", "kind": "Flur", "name": "Holenstrass", "gde": "Urdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Oberdorf", "kind": "Siedlung", "name": "Oberdorf", "gde": "Regensdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Alt-Regensberg", "kind": "Gebäude", "name": "Burg Alt-Regensberg", "gde": "Regensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Riet", "kind": "Flur", "name": "Riet", "gde": "Schlieren", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Michlenmatten", "kind": "Flur", "name": "Michlenmatten", "gde": "Schlieren", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Pfungin Hof", "kind": "Gebäude", "name": "Pfungin Hof", "gde": "Schlieren", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Hofmatte", "kind": "Flur", "name": "Hofmatte", "gde": "Schlieren", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Gänseweide", "kind": "Flur", "name": "Gänseweide", "gde": "Schlieren", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Schnabelburg", "kind": "Gebäude", "name": "Schnabelburg", "gde": "Hausen am Albis", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Halden", "kind": "Flur", "name": "Halden", "gde": "Thalwil", "land": "ZH", "grade": "unsicher"}
+{"q": "Susenhalden", "kind": "Flur", "name": "Susenhalden", "gde": "Thalwil", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Lienheim", "kind": "Siedlung", "name": "Lienheim", "gde": "Hohentengen am Hochrhein", "land": "DE", "grade": "sicher"}
+{"q": "Neunkirch", "kind": "Siedlung", "name": "Neunkirch", "gde": "Neunkirch", "land": "SH", "grade": "sicher"}
+{"q": "Assisi", "kind": "Siedlung", "name": "Assisi", "gde": "Assisi", "land": "IT", "grade": "sicher"}
+{"q": "Ensisheim", "kind": "Siedlung", "name": "Ensisheim", "gde": "Ensisheim", "land": "FR", "grade": "sicher"}
+{"q": "Maschwanden", "kind": "Siedlung", "name": "Maschwanden", "gde": "Maschwanden", "land": "ZH", "grade": "sicher"}
+{"q": "Hallwil", "kind": "Gebäude", "name": "Schloss Hallwyl", "gde": "Seengen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Rüschlikon", "kind": "Siedlung", "name": "Rüschlikon", "gde": "Rüschlikon", "land": "ZH", "grade": "sicher"}
+{"q": "Heiligenholz", "kind": "Flur", "name": "Heiligenholz", "gde": "Thalwil", "land": "ZH", "grade": "unsicher"}
+{"q": "Hofstatt", "kind": "Flur", "name": "Hofstatt", "gde": "Thalwil", "land": "ZH", "grade": "unsicher"}
+{"q": "Furtibach", "kind": "Flur", "name": "Furtibach", "gde": "Thalwil", "land": "ZH", "grade": "unsicher"}
+{"q": "Kilchriet", "kind": "Flur", "name": "Kilchriet", "gde": "Thalwil", "land": "ZH", "grade": "unsicher"}
+{"q": "Hegisch", "kind": "Flur", "name": "Hegisch", "gde": "Thalwil", "land": "ZH", "grade": "unsicher"}
+{"q": "Zürichsee", "kind": "Gewässer", "name": "Zürichsee", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Ludretikon", "kind": "Siedlung", "name": "Ludretikon", "gde": "Thalwil", "land": "ZH", "grade": "sicher"}
+{"q": "Winterthur", "kind": "Siedlung", "name": "Winterthur", "gde": "Winterthur", "land": "ZH", "grade": "sicher"}
+{"q": "Linsibühl", "kind": "Flur", "name": "Linsibühl", "gde": "Oberrieden", "land": "ZH", "grade": "unsicher"}
+{"q": "Horn", "kind": "Siedlung", "name": "Horn", "gde": "Grenzach-Wyhlen", "land": "DE", "grade": "unsicher"}
+{"q": "Grüningen", "kind": "Siedlung", "name": "Grüningen", "gde": "Grüningen", "land": "ZH", "grade": "sicher"}
+{"q": "Naglikon", "kind": "Flur", "name": "Naglikon", "gde": "Meilen", "land": "ZH", "grade": "unsicher"}
+{"q": "Wilen", "kind": "Siedlung", "name": "Wilen", "gde": "Freienbach", "land": "SZ", "grade": "unsicher"}
+{"q": "Schachen", "kind": "Flur", "name": "Schachen", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Hirzlis Güter", "kind": "Flur", "name": "Hirzlis Güter", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Freienbach", "kind": "Siedlung", "name": "Freienbach", "gde": "Freienbach", "land": "SZ", "grade": "sicher"}
+{"q": "Wädenswil", "kind": "Siedlung", "name": "Wädenswil", "gde": "Wädenswil", "land": "ZH", "grade": "sicher"}
+{"q": "Kilchberg", "kind": "Siedlung", "name": "Kilchberg", "gde": "Kilchberg", "land": "ZH", "grade": "sicher"}
+{"q": "Wettingerhaus", "kind": "Gebäude", "name": "Wettingerhaus", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Mindere Stadt Zürich", "kind": "Siedlung", "name": "Kleine Stadt (Zürich links der Limmat)", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Mehrere Stadt Zürich", "kind": "Siedlung", "name": "Grosse Stadt (Zürich rechts der Limmat)", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Rossmarkt", "kind": "Flur", "name": "Rossmarkt", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Geissturm", "kind": "Gebäude", "name": "Geissturm", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Spanweid", "kind": "Gebäude", "name": "Spanweid", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Oberweningen", "kind": "Siedlung", "name": "Oberweningen", "gde": "Oberweningen", "land": "ZH", "grade": "sicher"}
+{"q": "Kirchgasse", "kind": "Flur", "name": "Kirchgasse", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Lützel", "kind": "Gebäude", "name": "Kloster Lützel (Abbaye de Lucelle)", "gde": "Lucelle", "land": "FR", "grade": "sicher"}
+{"q": "Bistum Basel", "kind": "Bistum", "name": "Bistum Basel", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Lunkhofen", "kind": "Siedlung", "name": "Lunkhofen (Oberlunkhofen/Unterlunkhofen)", "gde": "", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Oberhaus", "kind": "Gebäude", "name": "Oberhaus", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Königsfelden", "kind": "Gebäude", "name": "Kloster Königsfelden", "gde": "Windisch", "land": "AG", "grade": "sicher"}
+{"q": "Unter Zäunen", "kind": "Flur", "name": "Untere Zäune", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Grosse Stadt", "kind": "Siedlung", "name": "Grosse Stadt (Zürich rechts der Limmat)", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Kleine Stadt", "kind": "Siedlung", "name": "Kleine Stadt (Zürich links der Limmat)", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Haus zur Kapelle", "kind": "Gebäude", "name": "Haus zur Kapelle", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Stadelhofen", "kind": "Siedlung", "name": "Stadelhofen", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Enziskilch", "kind": "Flur", "name": "Enziskilch", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Unterstrass", "kind": "Siedlung", "name": "Unterstrass", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Urwise", "kind": "Flur", "name": "Urwise", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Ennetwisen", "kind": "Flur", "name": "Ennetwisen", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Zurzach", "kind": "Siedlung", "name": "Bad Zurzach", "gde": "Zurzach", "land": "AG", "grade": "sicher"}
+{"q": "Egerden", "kind": "Flur", "name": "Egerden", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Seehof", "kind": "Gebäude", "name": "Seehof", "gde": "Regensdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Meiersholz", "kind": "Flur", "name": "Meiersholz", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Lachen", "kind": "Flur", "name": "Lachen", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Niederer Weingarten", "kind": "Flur", "name": "Niederer Weingarten", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Gsteig", "kind": "Flur", "name": "Gsteig", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Wülflingen", "kind": "Siedlung", "name": "Wülflingen", "gde": "Winterthur", "land": "ZH", "grade": "sicher"}
+{"q": "Niederregensdorf", "kind": "Siedlung", "name": "Niederregensdorf", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Meierhof Ennetwisen", "kind": "Gebäude", "name": "Meierhof Ennetwisen", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Breitenloo", "kind": "Flur", "name": "Breitenloo", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Egg", "kind": "Flur", "name": "Egg", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Wattweg", "kind": "Flur", "name": "Wattweg", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Ampherslo", "kind": "Flur", "name": "Ampherslo", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Trochenlo", "kind": "Flur", "name": "Trochenlo", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Zaphenwinckel", "kind": "Flur", "name": "Zaphenwinckel", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Schönenbuch", "kind": "Flur", "name": "Schönenbuch", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Ger", "kind": "Flur", "name": "Ger", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Grebelsrüti", "kind": "Flur", "name": "Grebelsrüti", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Allmend", "kind": "Flur", "name": "Allmend", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Pferrichriet", "kind": "Flur", "name": "Pferrichriet", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Aa", "kind": "Gewässer", "name": "Aa", "gde": "Regensdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Langwatt", "kind": "Flur", "name": "Langwatt", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Friesenwiesen", "kind": "Flur", "name": "Friesenwiesen", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Neunbrunnen", "kind": "Flur", "name": "Neunbrunnen", "gde": "Regensdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Eigen", "kind": "Flur", "name": "Eigen", "gde": "Regensdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Bösch", "kind": "Flur", "name": "Bösch", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Breitenwiesen", "kind": "Flur", "name": "Breitenwiesen", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Böschenwiesen", "kind": "Flur", "name": "Böschenwiesen", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Egerten", "kind": "Flur", "name": "Egerten", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Laufenburg", "kind": "Siedlung", "name": "Laufenburg", "gde": "Laufenburg", "land": "AG", "grade": "sicher"}
+{"q": "Des Herzogen Fach", "kind": "Gebäude", "name": "Des Herzogen Fach", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Stock", "kind": "Flur", "name": "Stock", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Wattenweg", "kind": "Flur", "name": "Wattenweg", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Griess", "kind": "Flur", "name": "Griess", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Niedere Breite", "kind": "Flur", "name": "Niedere Breite", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Keiben", "kind": "Flur", "name": "Keiben", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "St. Niklaus-Häuslein", "kind": "Gebäude", "name": "St. Niklaus-Häuslein", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Affolterer Gehürst", "kind": "Flur", "name": "Affolterer Gehürst", "gde": "Regensdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Bombach", "kind": "Flur", "name": "Bombach", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Klingen", "kind": "Gebäude", "name": "Altenklingen", "gde": "Wigoltingen", "land": "TG", "grade": "unsicher"}
+{"q": "Zollikon", "kind": "Siedlung", "name": "Zollikon", "gde": "Zollikon", "land": "ZH", "grade": "sicher"}
+{"q": "Brunnader", "kind": "Flur", "name": "Brunnader", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Oberdorf (Zürich)", "kind": "Siedlung", "name": "Oberdorf", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Hölzli", "kind": "Flur", "name": "Hölzli", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Niederdorf (Zürich)", "kind": "Siedlung", "name": "Niederdorf", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Gissübel", "kind": "Flur", "name": "Gissübel", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Trottbaum", "kind": "Flur", "name": "Trottbaum", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Tiergarten", "kind": "Flur", "name": "Tiergarten", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Florenz", "kind": "Siedlung", "name": "Firenze", "gde": "Firenze", "land": "IT", "grade": "sicher"}
+{"q": "Nürnberg", "kind": "Siedlung", "name": "Nürnberg", "gde": "Nürnberg", "land": "DE", "grade": "sicher"}
+{"q": "Unter Linden", "kind": "Flur", "name": "Unter Linden", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Kilchhalde", "kind": "Flur", "name": "Kilchhalde", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Einsiedeln", "kind": "Siedlung", "name": "Einsiedeln", "gde": "Einsiedeln", "land": "SZ", "grade": "sicher"}
+{"q": "Ennetwiesen", "kind": "Flur", "name": "Ennetwiesen", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Bächeli", "kind": "Flur", "name": "Bächeli", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Grosses Gesteig", "kind": "Flur", "name": "Grosses Gesteig", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Kleines Gesteig", "kind": "Flur", "name": "Kleines Gesteig", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Zürichgau", "kind": "Region", "name": "Zürichgau", "gde": "", "land": "ZH", "grade": "sicher"}
+{"q": "Rorbossers Gütli", "kind": "Flur", "name": "Rorbossers Gütli", "gde": "Niederhasli", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Bülach", "kind": "Siedlung", "name": "Bülach", "gde": "Bülach", "land": "ZH", "grade": "sicher"}
+{"q": "Winkel", "kind": "Siedlung", "name": "Winkel", "gde": "Winkel", "land": "ZH", "grade": "sicher"}
+{"q": "Oberglatt", "kind": "Siedlung", "name": "Oberglatt", "gde": "Oberglatt", "land": "ZH", "grade": "sicher"}
+{"q": "Viterbo", "kind": "Siedlung", "name": "Viterbo", "gde": "Viterbo", "land": "IT", "grade": "sicher"}
+{"q": "Gottlieben", "kind": "Siedlung", "name": "Gottlieben", "gde": "Gottlieben", "land": "TG", "grade": "sicher"}
+{"q": "Mettmenhasli", "kind": "Siedlung", "name": "Mettmenhasli", "gde": "Niederhasli", "land": "ZH", "grade": "sicher"}
+{"q": "Haus zum Ochsen", "kind": "Gebäude", "name": "Haus zum Ochsen", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Haus zum Wilden Mann", "kind": "Gebäude", "name": "Haus zum Wilden Mann", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Dietrichs Gut", "kind": "Flur", "name": "Dietrichs Gut", "gde": "Niederhasli", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Widem", "kind": "Flur", "name": "Widem", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Der Kinder Anwand", "kind": "Flur", "name": "Der Kinder Anwand", "gde": "Unterengstringen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Schloss Wasserstelz", "kind": "Gebäude", "name": "Schwarzwasserstelz", "gde": "Fisibach", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Kinderen Anwand", "kind": "Flur", "name": "Kinderen Anwand", "gde": "Unterengstringen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Unterengstringen", "kind": "Siedlung", "name": "Unterengstringen", "gde": "Unterengstringen", "land": "ZH", "grade": "sicher"}
+{"q": "Hurst", "kind": "Flur", "name": "Hurst", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Kriegenried", "kind": "Flur", "name": "Kriegenried", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Holzerenacker", "kind": "Flur", "name": "Holzerenacker", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Rietacker", "kind": "Flur", "name": "Rietacker", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Juch", "kind": "Flur", "name": "Juch", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Segelacker", "kind": "Flur", "name": "Segelacker", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Lorenäckerli", "kind": "Flur", "name": "Lorenäckerli", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Riedenhalden", "kind": "Flur", "name": "Riedenhalden", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Tünisrüti", "kind": "Flur", "name": "Tünisrüti", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Keiblang", "kind": "Flur", "name": "Keiblang", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Stockacker", "kind": "Flur", "name": "Stockacker", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Büchel", "kind": "Flur", "name": "Büchel", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Kapf", "kind": "Flur", "name": "Kapf", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Hunneberg", "kind": "Flur", "name": "Hunneberg", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Fressenhurst", "kind": "Flur", "name": "Fressenhurst", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Ebnet", "kind": "Flur", "name": "Ebnet", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Falden", "kind": "Flur", "name": "Falden", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Zell", "kind": "Siedlung", "name": "Zell", "gde": "Zell", "land": "ZH", "grade": "unsicher"}
+{"q": "Niederes Amt", "kind": "Region", "name": "Niederes Amt", "gde": "", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Meierhof Adlikon", "kind": "Gebäude", "name": "Meierhof Adlikon", "gde": "Regensdorf", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Grossholz", "kind": "Flur", "name": "Grossholz", "gde": "Hochfelden", "land": "ZH", "grade": "unsicher"}
+{"q": "Herrenwiese", "kind": "Flur", "name": "Herrenwiesen", "gde": "Hochfelden", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Seen", "kind": "Siedlung", "name": "Seen", "gde": "Winterthur", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Horgen", "kind": "Siedlung", "name": "Horgen", "gde": "Horgen", "land": "ZH", "grade": "sicher"}
+{"q": "Glatt", "kind": "Gewässer", "name": "Glatt", "gde": "", "land": "ZH", "grade": "sicher"}
+{"q": "Herrenwiesen", "kind": "Flur", "name": "Herrenwiesen", "gde": "Hochfelden", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Bülacher Hard", "kind": "Flur", "name": "Bülacher Hard", "gde": "Bülach", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Rütinen", "kind": "Flur", "name": "Rütinen", "gde": "Hochfelden", "land": "ZH", "grade": "unsicher"}
+{"q": "Grosses Holz", "kind": "Flur", "name": "Grossholz", "gde": "Hochfelden", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Bannhalden", "kind": "Flur", "name": "Bannhalden", "gde": "", "land": "ZH", "grade": "unsicher"}
+{"q": "Wart", "kind": "Gebäude", "name": "Burg Wart", "gde": "Neftenbach", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Winterberg", "kind": "Siedlung", "name": "Winterberg", "gde": "Lindau", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Gerhart", "kind": "Flur", "name": "Gerhart", "gde": "Hüntwangen", "land": "ZH", "grade": "unsicher"}
+{"q": "Obere Murhalden", "kind": "Flur", "name": "Obere Murhalden", "gde": "Hüntwangen", "land": "ZH", "grade": "unsicher"}
+{"q": "Rapolts Hofstatt", "kind": "Flur", "name": "Rapolts Hofstatt", "gde": "Hüntwangen", "land": "ZH", "grade": "unsicher"}
+{"q": "Hüntwangen", "kind": "Siedlung", "name": "Hüntwangen", "gde": "Hüntwangen", "land": "ZH", "grade": "sicher"}
+{"q": "Nöggis Acker", "kind": "Flur", "name": "Nöggis Acker", "gde": "", "land": "ZH", "grade": "unsicher"}
+{"q": "Nellenburg", "kind": "Gebäude", "name": "Nellenburg", "gde": "Stockach", "land": "DE", "grade": "sicher"}
+{"q": "Hegau", "kind": "Region", "name": "Hegau", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Madach", "kind": "Region", "name": "Madach", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Nöggis Feld", "kind": "Flur", "name": "Nöggis Feld", "gde": "Wil", "land": "ZH", "grade": "unsicher"}
+{"q": "Rafzerfeld", "kind": "Region", "name": "Rafzerfeld", "gde": "", "land": "ZH", "grade": "sicher"}
+{"q": "Wiler Weg", "kind": "Flur", "name": "Wiler Weg", "gde": "", "land": "ZH", "grade": "unsicher"}
+{"q": "Zürichstrasse", "kind": "Flur", "name": "Zürichstrasse", "gde": "Rafz", "land": "ZH", "grade": "unsicher"}
+{"q": "Rafzerstrasse", "kind": "Flur", "name": "Rafzerstrasse", "gde": "Wil", "land": "ZH", "grade": "unsicher"}
+{"q": "Glattfelden", "kind": "Siedlung", "name": "Glattfelden", "gde": "Glattfelden", "land": "ZH", "grade": "sicher"}
+{"q": "Rhein", "kind": "Gewässer", "name": "Rhein", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Uttenhofen", "kind": "Siedlung", "name": "Uttenhofen", "gde": "Tengen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Rossberg", "kind": "Siedlung", "name": "Rossberg", "gde": "Winterthur", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Kappel am Albis", "kind": "Siedlung", "name": "Kappel am Albis", "gde": "Kappel am Albis", "land": "ZH", "grade": "sicher"}
+{"q": "Osnabrück", "kind": "Siedlung", "name": "Osnabrück", "gde": "Osnabrück", "land": "DE", "grade": "sicher"}
+{"q": "Bistum Köln", "kind": "Bistum", "name": "Erzbistum Köln", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Erzbistum Köln", "kind": "Bistum", "name": "Erzbistum Köln", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Eggenwil", "kind": "Siedlung", "name": "Eggenwil", "gde": "Eggenwil", "land": "AG", "grade": "unsicher"}
+{"q": "Wettinger Höfe", "kind": "Siedlung", "name": "Wettinger Höfe", "gde": "Würenlos", "land": "AG", "grade": "unsicher"}
+{"q": "Bick", "kind": "Flur", "name": "Bick", "gde": "Würenlos", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Münchwis", "kind": "Flur", "name": "Münchwis", "gde": "Würenlos", "land": "AG", "grade": "unsicher"}
+{"q": "Oetlikon", "kind": "Siedlung", "name": "Oetlikon", "gde": "Würenlos", "land": "AG", "grade": "sicher"}
+{"q": "Freiburg im Breisgau", "kind": "Siedlung", "name": "Freiburg im Breisgau", "gde": "Freiburg im Breisgau", "land": "DE", "grade": "sicher"}
+{"q": "Radolfzell", "kind": "Siedlung", "name": "Radolfzell am Bodensee", "gde": "Radolfzell am Bodensee", "land": "DE", "grade": "sicher"}
+{"q": "Birmenstorf", "kind": "Siedlung", "name": "Birmenstorf", "gde": "Birmenstorf", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Kempfenhof", "kind": "Siedlung", "name": "Kempfhof", "gde": "Würenlos", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Wasserstelz", "kind": "Gebäude", "name": "Burg Weisswasserstelz", "gde": "Hohentengen am Hochrhein", "land": "DE", "grade": "unsicher"}
+{"q": "Obwalden", "kind": "Region", "name": "Obwalden", "gde": "", "land": "OW", "grade": "sicher"}
+{"q": "Trub", "kind": "Siedlung", "name": "Trub", "gde": "Trub", "land": "BE", "grade": "wahrscheinlich"}
+{"q": "Liebegg", "kind": "Gebäude", "name": "Schloss Liebegg", "gde": "Gränichen", "land": "AG", "grade": "sicher"}
+{"q": "Schalchen", "kind": "Siedlung", "name": "Schalchen", "gde": "Wildberg", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Hub", "kind": "unklar", "name": "Hub", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Hof der von Wil", "kind": "Gebäude", "name": "Hof der von Wil", "gde": "Otelfingen", "land": "ZH", "grade": "unsicher"}
+{"q": "Aarau", "kind": "Siedlung", "name": "Aarau", "gde": "Aarau", "land": "AG", "grade": "sicher"}
+{"q": "Bistum Chur", "kind": "Bistum", "name": "Bistum Chur", "gde": "", "land": "GR", "grade": "sicher"}
+{"q": "St. Gallen", "kind": "Siedlung", "name": "St. Gallen", "gde": "St. Gallen", "land": "SG", "grade": "sicher"}
+{"q": "Oetwil", "kind": "Siedlung", "name": "Oetwil an der Limmat", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Huber Hube", "kind": "Flur", "name": "Huber Hube", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "unsicher"}
+{"q": "Dahinden", "kind": "Flur", "name": "Dahinden", "gde": "Weiningen", "land": "ZH", "grade": "unsicher"}
+{"q": "Grasenberg", "kind": "Flur", "name": "Grasenberg", "gde": "Dielsdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Mühleweg", "kind": "Flur", "name": "Mühleweg", "gde": "Steinmaur", "land": "ZH", "grade": "unsicher"}
+{"q": "Espan", "kind": "Flur", "name": "Espan", "gde": "Steinmaur", "land": "ZH", "grade": "unsicher"}
+{"q": "Niedersteinmaur", "kind": "Siedlung", "name": "Niedersteinmaur", "gde": "Steinmaur", "land": "ZH", "grade": "sicher"}
+{"q": "Endingen", "kind": "Siedlung", "name": "Endingen", "gde": "Endingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Schneisingen", "kind": "Siedlung", "name": "Schneisingen", "gde": "Schneisingen", "land": "AG", "grade": "sicher"}
+{"q": "Erlacker", "kind": "Flur", "name": "Erlacker", "gde": "Dielsdorf", "land": "ZH", "grade": "unsicher"}
+{"q": "Riedt", "kind": "Siedlung", "name": "Riedt", "gde": "Neerach", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Trubengut", "kind": "Flur", "name": "Trubengut", "gde": "Steinmaur", "land": "ZH", "grade": "unsicher"}
+{"q": "Aare", "kind": "Gewässer", "name": "Aare", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Bischofszell", "kind": "Siedlung", "name": "Bischofszell", "gde": "Bischofszell", "land": "TG", "grade": "sicher"}
+{"q": "Waldhausen", "kind": "Siedlung", "name": "Waldhausen", "gde": "Fisibach", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Unterehrendingen", "kind": "Siedlung", "name": "Unterehrendingen", "gde": "Ehrendingen", "land": "AG", "grade": "sicher"}
+{"q": "Ägeri", "kind": "Siedlung", "name": "Oberägeri", "gde": "Oberägeri", "land": "ZG", "grade": "unsicher"}
+{"q": "Niederweningen", "kind": "Siedlung", "name": "Niederweningen", "gde": "Niederweningen", "land": "ZH", "grade": "sicher"}
+{"q": "Dachsleren", "kind": "Siedlung", "name": "Dachsleren", "gde": "Schleinikon", "land": "ZH", "grade": "sicher"}
+{"q": "Flaach", "kind": "Siedlung", "name": "Flaach", "gde": "Flaach", "land": "ZH", "grade": "sicher"}
+{"q": "Balm", "kind": "Siedlung", "name": "Balm", "gde": "Lottstetten", "land": "DE", "grade": "sicher"}
+{"q": "Ellikon am Rhein", "kind": "Siedlung", "name": "Ellikon am Rhein", "gde": "Marthalen", "land": "ZH", "grade": "sicher"}
+{"q": "Nack", "kind": "Siedlung", "name": "Nack", "gde": "Lottstetten", "land": "DE", "grade": "sicher"}
+{"q": "Lottstetten", "kind": "Siedlung", "name": "Lottstetten", "gde": "Lottstetten", "land": "DE", "grade": "sicher"}
+{"q": "Wasterkingen", "kind": "Siedlung", "name": "Wasterkingen", "gde": "Wasterkingen", "land": "ZH", "grade": "sicher"}
+{"q": "Gündelwangen", "kind": "Siedlung", "name": "Gündelwangen", "gde": "Bonndorf im Schwarzwald", "land": "DE", "grade": "sicher"}
+{"q": "Bonndorf", "kind": "Siedlung", "name": "Bonndorf im Schwarzwald", "gde": "Bonndorf im Schwarzwald", "land": "DE", "grade": "sicher"}
+{"q": "Diessenhofen", "kind": "Siedlung", "name": "Diessenhofen", "gde": "Diessenhofen", "land": "TG", "grade": "sicher"}
+{"q": "Sargans", "kind": "Siedlung", "name": "Sargans", "gde": "Sargans", "land": "SG", "grade": "sicher"}
+{"q": "Bühlgut", "kind": "Flur", "name": "Bühlgut", "gde": "Ehrendingen", "land": "AG", "grade": "unsicher"}
+{"q": "Schürers Gut", "kind": "Flur", "name": "Schürers Gut", "gde": "Schleinikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Salzmanns Gut", "kind": "Flur", "name": "Salzmanns Gut", "gde": "Schleinikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Dangstetten", "kind": "Siedlung", "name": "Dangstetten", "gde": "Küssaberg", "land": "DE", "grade": "sicher"}
+{"q": "Im Gewand", "kind": "Flur", "name": "Im Gewand", "gde": "Schleinikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Gassmanns Gut", "kind": "Flur", "name": "Gassmanns Gut", "gde": "Schleinikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Rorer", "kind": "Flur", "name": "Rorer", "gde": "Schleinikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Zum Furt", "kind": "Flur", "name": "Zum Furt", "gde": "Schleinikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Rietheim", "kind": "Siedlung", "name": "Rietheim", "gde": "Zurzach", "land": "AG", "grade": "sicher"}
+{"q": "Bläsierhaus Klingnau", "kind": "Gebäude", "name": "Propstei Klingnau (Bläsierhaus)", "gde": "Klingnau", "land": "AG", "grade": "sicher"}
+{"q": "Buck", "kind": "Flur", "name": "Buck", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Spitalhof", "kind": "Gebäude", "name": "Spitalhof", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Mühlhalde", "kind": "Flur", "name": "Mühlhalde", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Erlen", "kind": "Flur", "name": "Erlen", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Sulzbergwiesen", "kind": "Flur", "name": "Sulzbergwiesen", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Bollen", "kind": "Flur", "name": "Bollen", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "unsicher"}
+{"q": "Pfaffenbüel", "kind": "Flur", "name": "Pfaffenbüel", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Äsch", "kind": "Flur", "name": "Äsch", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Tavernmatt", "kind": "Flur", "name": "Tavernmatt", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Birch", "kind": "Flur", "name": "Birch", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Langwiesen", "kind": "Flur", "name": "Langwiesen", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Baumgarten", "kind": "Flur", "name": "Baumgarten", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Taverne", "kind": "Gebäude", "name": "Taverne", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Nieder Hungerbüel", "kind": "Flur", "name": "Nieder Hungerbüel", "gde": "Oetwil an der Limmat", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Siggenthal", "kind": "Region", "name": "Siggenthal", "gde": "", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Spielhof", "kind": "Flur", "name": "Spielhof", "gde": "Untersiggenthal", "land": "AG", "grade": "unsicher"}
+{"q": "Untersiggenthal", "kind": "Siedlung", "name": "Untersiggenthal", "gde": "Untersiggenthal", "land": "AG", "grade": "sicher"}
+{"q": "Obersiggenthal", "kind": "Siedlung", "name": "Obersiggenthal", "gde": "Obersiggenthal", "land": "AG", "grade": "sicher"}
+{"q": "Beromünster", "kind": "Siedlung", "name": "Beromünster", "gde": "Beromünster", "land": "LU", "grade": "sicher"}
+{"q": "Hennenbrunnen", "kind": "Flur", "name": "Hennenbrunnen", "gde": "Remetschwil", "land": "AG", "grade": "unsicher"}
+{"q": "Freiburg im Üechtland", "kind": "Siedlung", "name": "Freiburg im Üechtland", "gde": "Freiburg", "land": "FR", "grade": "sicher"}
+{"q": "Burgdorf", "kind": "Siedlung", "name": "Burgdorf", "gde": "Burgdorf", "land": "BE", "grade": "sicher"}
+{"q": "Wohlenschwil", "kind": "Siedlung", "name": "Wohlenschwil", "gde": "Wohlenschwil", "land": "AG", "grade": "sicher"}
+{"q": "Starretschwil", "kind": "Siedlung", "name": "Staretschwil", "gde": "Oberrohrdorf", "land": "AG", "grade": "sicher"}
+{"q": "Waldburg", "kind": "Siedlung", "name": "Waldburg", "gde": "Waldburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Oberrohrdorf", "kind": "Siedlung", "name": "Oberrohrdorf", "gde": "Oberrohrdorf", "land": "AG", "grade": "sicher"}
+{"q": "Mumpf", "kind": "Siedlung", "name": "Mumpf", "gde": "Mumpf", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Spiegelgasse", "kind": "Flur", "name": "Spiegelgasse", "gde": "Bremgarten", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Reuss", "kind": "Gewässer", "name": "Reuss", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Schmidsmatte", "kind": "Flur", "name": "Schmidsmatte", "gde": "Mellingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Mühlebach", "kind": "Gewässer", "name": "Mühlebach", "gde": "Mellingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Goldowers Matte", "kind": "Flur", "name": "Goldowers Matte", "gde": "Mellingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Buggenmühle", "kind": "Gebäude", "name": "Buggenmühle", "gde": "Mellingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Schettwismatt", "kind": "Flur", "name": "Schettwismatt", "gde": "Mellingen", "land": "AG", "grade": "unsicher"}
+{"q": "Schmitzmatt", "kind": "Flur", "name": "Schmitzmatt", "gde": "Mellingen", "land": "AG", "grade": "unsicher"}
+{"q": "Mägenwil", "kind": "Siedlung", "name": "Mägenwil", "gde": "Mägenwil", "land": "AG", "grade": "sicher"}
+{"q": "Schönhart", "kind": "Flur", "name": "Schönhart", "gde": "Mellingen", "land": "AG", "grade": "unsicher"}
+{"q": "Grünberg", "kind": "Flur", "name": "Grünberg", "gde": "Mellingen", "land": "AG", "grade": "unsicher"}
+{"q": "Utzenwerd", "kind": "Flur", "name": "Utzenwerd", "gde": "Mellingen", "land": "AG", "grade": "unsicher"}
+{"q": "Mindere Kreuzzelg", "kind": "Flur", "name": "Mindere Kreuzzelg", "gde": "Mellingen", "land": "AG", "grade": "unsicher"}
+{"q": "Steggraben", "kind": "Flur", "name": "Steggraben", "gde": "Mellingen", "land": "AG", "grade": "unsicher"}
+{"q": "Obere Schuppose", "kind": "Flur", "name": "Obere Schuppose", "gde": "Glattfelden", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Münzlishausen", "kind": "Siedlung", "name": "Münzlishausen", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Trient", "kind": "Bistum", "name": "Trient", "gde": "Trient", "land": "IT", "grade": "sicher"}
+{"q": "Frauenfeld", "kind": "Siedlung", "name": "Frauenfeld", "gde": "Frauenfeld", "land": "TG", "grade": "sicher"}
+{"q": "Oberelsass", "kind": "Region", "name": "Oberelsass", "gde": "", "land": "FR", "grade": "sicher"}
+{"q": "Hochstrasse", "kind": "Flur", "name": "Hochstrasse", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Obere Gasse", "kind": "Flur", "name": "Obere Gasse", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Limmatbrücke", "kind": "Gebäude", "name": "Limmatbrücke", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Tiefenau", "kind": "Flur", "name": "Tiefenau", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Haus zur Rose", "kind": "Gebäude", "name": "Haus zur Rose", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Gehelde", "kind": "Flur", "name": "Gehelde", "gde": "Baden", "land": "AG", "grade": "unsicher"}
+{"q": "Waldshut", "kind": "Siedlung", "name": "Waldshut", "gde": "Waldshut-Tiengen", "land": "DE", "grade": "sicher"}
+{"q": "Lucca", "kind": "Siedlung", "name": "Lucca", "gde": "Lucca", "land": "IT", "grade": "unsicher"}
+{"q": "Bistum Lüttich", "kind": "Bistum", "name": "Bistum Lüttich", "gde": "Liège", "land": "BE", "grade": "sicher"}
+{"q": "Stühlingen", "kind": "Siedlung", "name": "Stühlingen", "gde": "Stühlingen", "land": "DE", "grade": "sicher"}
+{"q": "Künten", "kind": "Siedlung", "name": "Künten", "gde": "Künten", "land": "AG", "grade": "sicher"}
+{"q": "Haus zum Weissen Hahn", "kind": "Gebäude", "name": "Haus zum Weissen Hahn", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Juchshalde", "kind": "Flur", "name": "Juchshalde", "gde": "Ennetbaden", "land": "AG", "grade": "unsicher"}
+{"q": "Haus zum Roten Ochsen", "kind": "Gebäude", "name": "Haus zum Roten Ochsen", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Haus zur Leiter", "kind": "Gebäude", "name": "Haus zur Leiter", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Haus zur Waage", "kind": "Gebäude", "name": "Haus zur Waage", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Mittlere Gasse", "kind": "Flur", "name": "Mittlere Gasse", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Brotlaube", "kind": "Gebäude", "name": "Brotlaube", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Haus zum Steinbock", "kind": "Gebäude", "name": "Haus zum Steinbock", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Haus zum Weissen Kreuz", "kind": "Gebäude", "name": "Haus zum Weissen Kreuz", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Eidberg", "kind": "Siedlung", "name": "Eidberg", "gde": "Winterthur", "land": "ZH", "grade": "sicher"}
+{"q": "Altendorf", "kind": "Siedlung", "name": "Altendorf", "gde": "Altendorf", "land": "SZ", "grade": "sicher"}
+{"q": "Kloters Gut", "kind": "Flur", "name": "Kloters Gut", "gde": "Steinmaur", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Richentaler", "kind": "unklar", "name": "Richentaler", "gde": "Klingnau", "land": "AG", "grade": "unsicher"}
+{"q": "Webergasse", "kind": "Flur", "name": "Webergasse", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Wiese", "kind": "Gewässer", "name": "Wiese", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Rindermarkt Basel", "kind": "Flur", "name": "Rindermarkt", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Vitztumhof Basel", "kind": "Gebäude", "name": "Vitztumhof", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Kerlins Haus", "kind": "Gebäude", "name": "Kerlins Haus", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Oberes Tor Kleinbasel", "kind": "Gebäude", "name": "Riehentor", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Münsterhügel Basel", "kind": "Flur", "name": "Münsterhügel", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Webergasse Basel", "kind": "Flur", "name": "Webergasse", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Klingelberg", "kind": "Flur", "name": "Klingelberg", "gde": "Basel", "land": "BS", "grade": "unsicher"}
+{"q": "Inzlingen", "kind": "Siedlung", "name": "Inzlingen", "gde": "Inzlingen", "land": "DE", "grade": "sicher"}
+{"q": "Allschwil", "kind": "Siedlung", "name": "Allschwil", "gde": "Allschwil", "land": "BL", "grade": "sicher"}
+{"q": "Wettingerhof Basel", "kind": "Gebäude", "name": "Wettingerhof", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Schiffscheuer", "kind": "Gebäude", "name": "Schiffscheuer", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Grünegg", "kind": "Gebäude", "name": "Haus Grünegg", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Zur Sonne", "kind": "Gebäude", "name": "Haus zur Sonne", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Zum goldenen Rad", "kind": "Gebäude", "name": "Haus zum goldenen Rad", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Lenzburg", "kind": "Gebäude", "name": "Haus Lenzburg", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Königshaus", "kind": "Gebäude", "name": "Königshaus", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Zur Traube", "kind": "Gebäude", "name": "Haus zur Traube", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Zum goldenen Löwen", "kind": "Gebäude", "name": "Haus zum goldenen Löwen", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Theodorstor", "kind": "Gebäude", "name": "Riehentor", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Furbach", "kind": "Gebäude", "name": "Haus Furbach", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Zum roten Löwen", "kind": "Gebäude", "name": "Haus zum roten Löwen", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Zur schönen Ehre", "kind": "Gebäude", "name": "Haus zur schönen Ehre", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Antonierhof", "kind": "Gebäude", "name": "Antonierhof", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus Riehen", "kind": "Gebäude", "name": "Haus Riehen", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Zum Sternen", "kind": "Gebäude", "name": "Haus zum Sternen", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Geissriemenacker", "kind": "Flur", "name": "Geissriemenacker", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Rappoltshof", "kind": "Gebäude", "name": "Rappoltshof", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Kleinbasler Teich", "kind": "Gewässer", "name": "Riehenteich", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Zum Schutz", "kind": "Gebäude", "name": "Haus zum Schutz", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Brombach", "kind": "Siedlung", "name": "Brombach", "gde": "Lörrach", "land": "DE", "grade": "sicher"}
+{"q": "Zum Schlüssel", "kind": "Gebäude", "name": "Haus zum Schlüssel", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Kilchein", "kind": "Siedlung", "name": "Kirchen", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Haus zur Sonnen", "kind": "Gebäude", "name": "Haus zur Sonne", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "St. Clara-Hof", "kind": "Gebäude", "name": "St. Clara-Hof", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Rebgasse", "kind": "Flur", "name": "Rebgasse", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum Herbst", "kind": "Gebäude", "name": "Haus zum Herbst", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus Bergheim", "kind": "Gebäude", "name": "Haus Bergheim", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus Wolmans", "kind": "Gebäude", "name": "Haus Wolmans", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus Zulmans", "kind": "Gebäude", "name": "Haus Zulmans", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus zum Trauben", "kind": "Gebäude", "name": "Haus zum Trauben", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus Haltingen", "kind": "Gebäude", "name": "Haus Haltingen", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus Lörrach", "kind": "Gebäude", "name": "Haus Lörrach", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Wasserstelzen", "kind": "Flur", "name": "Wasserstelzen", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus Schwanau", "kind": "Gebäude", "name": "Haus Schwanau", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Wyhlen", "kind": "Siedlung", "name": "Wyhlen", "gde": "Grenzach-Wyhlen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Gehende Trotte", "kind": "Gebäude", "name": "Gehende Trotte", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus Furbach", "kind": "Gebäude", "name": "Haus Furbach", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus Roter Löwen", "kind": "Gebäude", "name": "Haus zum roten Löwen", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Wettingerhof", "kind": "Gebäude", "name": "Wettingerhof", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum Tütenkolben", "kind": "Gebäude", "name": "Haus zum Tütenkolben", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Oberer Ziegelhof", "kind": "Gebäude", "name": "Oberer Ziegelhof", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Rathaus Kleinbasel", "kind": "Gebäude", "name": "Rathaus Kleinbasel", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum Krebs", "kind": "Gebäude", "name": "Haus zum Krebs", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus Liechtenberg", "kind": "Gebäude", "name": "Haus Liechtenberg", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum Roten Vogel", "kind": "Gebäude", "name": "Haus zum Roten Vogel", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum Roten Schild", "kind": "Gebäude", "name": "Haus zum Roten Schild", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zur schönen Ehre", "kind": "Gebäude", "name": "Haus zur schönen Ehre", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Antonierhof Basel", "kind": "Gebäude", "name": "Antonierhof", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zum Trüben", "kind": "Gebäude", "name": "Haus zum Trüben", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus zum Sternen", "kind": "Gebäude", "name": "Haus zum Sternen", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Schorren", "kind": "Flur", "name": "Schorren", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Klingenberg", "kind": "Gebäude", "name": "Burg Klingenberg", "gde": "Homburg", "land": "TG", "grade": "unsicher"}
+{"q": "Münsterhügel", "kind": "Flur", "name": "Münsterhügel", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haus zum Schwarzen Rad", "kind": "Gebäude", "name": "Haus zum Schwarzen Rad", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Haus zur Glocke", "kind": "Gebäude", "name": "Haus zur Glocke", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Wettinger Garten", "kind": "Flur", "name": "Wettinger Garten", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Bläsitor", "kind": "Gebäude", "name": "Bläsitor", "gde": "Basel", "land": "BS", "grade": "sicher"}
+{"q": "Obertor", "kind": "Gebäude", "name": "Riehentor", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Teich (Kleinbasel)", "kind": "Gewässer", "name": "Riehenteich", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Zum Schütz (Kleinbasel)", "kind": "Flur", "name": "Zum Schütz", "gde": "Basel", "land": "BS", "grade": "unsicher"}
+{"q": "Nunningen", "kind": "Siedlung", "name": "Nunningen", "gde": "Nunningen", "land": "SO", "grade": "wahrscheinlich"}
+{"q": "Oberbasel", "kind": "Siedlung", "name": "Oberbasel (oberes Kleinbasel)", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Stockmatten", "kind": "Flur", "name": "Stockmatten", "gde": "Basel", "land": "BS", "grade": "unsicher"}
+{"q": "Beinwil", "kind": "Siedlung", "name": "Beinwil", "gde": "Beinwil", "land": "SO", "grade": "unsicher"}
+{"q": "Höllstein", "kind": "Siedlung", "name": "Höllstein", "gde": "Steinen", "land": "DE", "grade": "sicher"}
+{"q": "Interlaken", "kind": "Gebäude", "name": "Kloster Interlaken", "gde": "Interlaken", "land": "BE", "grade": "sicher"}
+{"q": "Humilimont", "kind": "Gebäude", "name": "Kloster Humilimont", "gde": "Marsens", "land": "FR", "grade": "sicher"}
+{"q": "Üsenberg", "kind": "Gebäude", "name": "Burg Üsenberg", "gde": "Breisach am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Nordschwaben", "kind": "Siedlung", "name": "Nordschwaben", "gde": "Schopfheim", "land": "DE", "grade": "sicher"}
+{"q": "Grenzacher Horn", "kind": "Flur", "name": "Grenzacher Horn", "gde": "Grenzach-Wyhlen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Buchhalde", "kind": "Flur", "name": "Buchhalde", "gde": "Riehen", "land": "BS", "grade": "unsicher"}
+{"q": "Rotenberg", "kind": "Gebäude", "name": "Burg Rotenburg (Wieslet)", "gde": "Kleines Wiesental", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Riegel", "kind": "Siedlung", "name": "Riegel am Kaiserstuhl", "gde": "Riegel am Kaiserstuhl", "land": "DE", "grade": "sicher"}
+{"q": "Eichsel", "kind": "Siedlung", "name": "Eichsel", "gde": "Rheinfelden (Baden)", "land": "DE", "grade": "sicher"}
+{"q": "Hüsingen", "kind": "Siedlung", "name": "Hüsingen", "gde": "Steinen", "land": "DE", "grade": "sicher"}
+{"q": "Herten", "kind": "Siedlung", "name": "Herten", "gde": "Rheinfelden (Baden)", "land": "DE", "grade": "sicher"}
+{"q": "Mülhausen", "kind": "Siedlung", "name": "Mulhouse", "gde": "Mulhouse", "land": "FR", "grade": "sicher"}
+{"q": "Breitmatten", "kind": "Flur", "name": "Breitmatten", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Dietelins Brünneli", "kind": "Gewässer", "name": "Dietelins Brünneli", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Niederes Feld", "kind": "Flur", "name": "Niederes Feld", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Mühlesteg", "kind": "Flur", "name": "Mühlesteg", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Mittleres Feld", "kind": "Flur", "name": "Mittleres Feld", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Oberes Feld", "kind": "Flur", "name": "Oberes Feld", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Mittlerer Weg", "kind": "Flur", "name": "Mittlerer Weg", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Rossers Matten", "kind": "Flur", "name": "Rossers Matten", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Haselrain", "kind": "Flur", "name": "Haselrain", "gde": "Riehen", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Hachberg", "kind": "Gebäude", "name": "Hochburg (Burg Hachberg)", "gde": "Emmendingen", "land": "DE", "grade": "sicher"}
+{"q": "Lörrach", "kind": "Siedlung", "name": "Lörrach", "gde": "Lörrach", "land": "DE", "grade": "sicher"}
+{"q": "Tüllingen", "kind": "Siedlung", "name": "Tüllingen", "gde": "Lörrach", "land": "DE", "grade": "sicher"}
+{"q": "Ötlingen", "kind": "Siedlung", "name": "Ötlingen", "gde": "Weil am Rhein", "land": "DE", "grade": "sicher"}
+{"q": "Bettingen", "kind": "Siedlung", "name": "Bettingen", "gde": "Bettingen", "land": "BS", "grade": "sicher"}
+{"q": "St.-Johannes-Schuppose", "kind": "Flur", "name": "St.-Johannes-Schuppose", "gde": "Riehen", "land": "BS", "grade": "unsicher"}
+{"q": "Niederholz", "kind": "Flur", "name": "Niederholz", "gde": "Riehen", "land": "BS", "grade": "sicher"}
+{"q": "Rheinstrasse", "kind": "Flur", "name": "Rheinstrasse", "gde": "Riehen", "land": "BS", "grade": "unsicher"}
+{"q": "Unter den Krämen", "kind": "Flur", "name": "Unter den Krämen", "gde": "Basel", "land": "BS", "grade": "wahrscheinlich"}
+{"q": "Wiesental", "kind": "Region", "name": "Wiesental", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Egringen", "kind": "Siedlung", "name": "Egringen", "gde": "Efringen-Kirchen", "land": "DE", "grade": "sicher"}
+{"q": "Binzen", "kind": "Siedlung", "name": "Binzen", "gde": "Binzen", "land": "DE", "grade": "sicher"}
+{"q": "Schopfheim", "kind": "Siedlung", "name": "Schopfheim", "gde": "Schopfheim", "land": "DE", "grade": "sicher"}
+{"q": "Schwörstadt", "kind": "Siedlung", "name": "Schwörstadt", "gde": "Schwörstadt", "land": "DE", "grade": "sicher"}
+{"q": "Rotenbach", "kind": "Flur", "name": "Rotenbach", "gde": "Schopfheim", "land": "DE", "grade": "unsicher"}
+{"q": "Steinbühl", "kind": "Flur", "name": "Steinbühl", "gde": "Schopfheim", "land": "DE", "grade": "unsicher"}
+{"q": "Widematte", "kind": "Flur", "name": "Widematte", "gde": "Schopfheim", "land": "DE", "grade": "unsicher"}
+{"q": "Niedere Mühle", "kind": "Gebäude", "name": "Niedere Mühle", "gde": "Schopfheim", "land": "DE", "grade": "unsicher"}
+{"q": "Holstein", "kind": "Siedlung", "name": "Höllstein", "gde": "Steinen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Buchacker", "kind": "Flur", "name": "Buchacker", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Niederfeld", "kind": "Flur", "name": "Niederfeld", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Erztal", "kind": "Flur", "name": "Erztal", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Niedertal", "kind": "Flur", "name": "Niedertal", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Pfifferholz", "kind": "Flur", "name": "Pfifferholz", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Vogelsang", "kind": "Flur", "name": "Vogelsang", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Pfaffengrund", "kind": "Flur", "name": "Pfaffengrund", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Anwander", "kind": "Flur", "name": "Anwander", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Pfaffental", "kind": "Flur", "name": "Pfaffental", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Oberfeld", "kind": "Flur", "name": "Oberfeld", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Jungholz", "kind": "Flur", "name": "Jungholz", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Oberes Jungholz", "kind": "Flur", "name": "Oberes Jungholz", "gde": "Maulburg", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Langengasse", "kind": "Flur", "name": "Langengasse", "gde": "Weil am Rhein", "land": "DE", "grade": "unsicher"}
+{"q": "Mappach", "kind": "Siedlung", "name": "Mappach", "gde": "Efringen-Kirchen", "land": "DE", "grade": "sicher"}
+{"q": "Efringen", "kind": "Siedlung", "name": "Efringen", "gde": "Efringen-Kirchen", "land": "DE", "grade": "sicher"}
+{"q": "Efringer Weg", "kind": "Flur", "name": "Efringer Weg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Fischinger Weg", "kind": "Flur", "name": "Fischinger Weg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Grossholzweg", "kind": "Flur", "name": "Grossholzweg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Breiter Weg", "kind": "Flur", "name": "Breiter Weg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Burgweg", "kind": "Flur", "name": "Burgweg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Welmlinger Rüti", "kind": "Flur", "name": "Welmlinger Rüti", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Kirchgrund", "kind": "Flur", "name": "Kirchgrund", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Schleifweg", "kind": "Flur", "name": "Schleifweg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Bruchental", "kind": "Flur", "name": "Bruchental", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Lerchenberg", "kind": "Flur", "name": "Lerchenberg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Bruggweg", "kind": "Flur", "name": "Bruggweg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Hofacker", "kind": "Flur", "name": "Hofacker", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Kochbrunnen", "kind": "Flur", "name": "Kochbrunnen", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Schallbach", "kind": "Siedlung", "name": "Schallbach", "gde": "Schallbach", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Moosmatte", "kind": "Flur", "name": "Moosmatte", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Alter Weg", "kind": "Flur", "name": "Alter Weg", "gde": "Efringen-Kirchen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Breisgau", "kind": "Region", "name": "Breisgau", "gde": "", "land": "DE", "grade": "sicher"}
+{"q": "Des alten Wolmans Hof", "kind": "Gebäude", "name": "Des alten Wolmans Hof", "gde": "Efringen-Kirchen", "land": "DE", "grade": "unsicher"}
+{"q": "Istein", "kind": "Siedlung", "name": "Istein", "gde": "Efringen-Kirchen", "land": "DE", "grade": "sicher"}
+{"q": "Roggenbach", "kind": "Gebäude", "name": "Burg Roggenbach", "gde": "Bonndorf im Schwarzwald", "land": "DE", "grade": "unsicher"}
+{"q": "Knutzschmatt", "kind": "Flur", "name": "Knutzschmatt", "gde": "Lörrach", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Kolbenmatt", "kind": "Flur", "name": "Kolbenmatt", "gde": "Lörrach", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Hägelberg", "kind": "Siedlung", "name": "Hägelberg", "gde": "Steinen", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Stocker", "kind": "Flur", "name": "Stocker", "gde": "Lörrach", "land": "DE", "grade": "unsicher"}
+{"q": "Sausenberg", "kind": "Gebäude", "name": "Sausenburg", "gde": "Kandern", "land": "DE", "grade": "sicher"}
+{"q": "Baselweg", "kind": "Flur", "name": "Baselweg", "gde": "Weil am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Mattenpfad", "kind": "Flur", "name": "Mattenpfad", "gde": "Weil am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Eichgasse", "kind": "Flur", "name": "Eichgasse", "gde": "Weil am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Gern", "kind": "Flur", "name": "Gern", "gde": "Weil am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Schildbühl", "kind": "Flur", "name": "Schildbühl", "gde": "Weil am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Kestal", "kind": "Flur", "name": "Kestal", "gde": "Weil am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Kalwen", "kind": "Flur", "name": "Kalwen", "gde": "Weil am Rhein", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Obertüllingen", "kind": "Siedlung", "name": "Obertüllingen", "gde": "Lörrach", "land": "DE", "grade": "sicher"}
+{"q": "Soultz", "kind": "Siedlung", "name": "Soultz-Haut-Rhin", "gde": "Soultz-Haut-Rhin", "land": "FR", "grade": "wahrscheinlich"}
+{"q": "Rheinhalde", "kind": "Flur", "name": "Rheinhalde", "gde": "Kaiserstuhl", "land": "AG", "grade": "unsicher"}
+{"q": "Heiliges Land", "kind": "Region", "name": "Heiliges Land", "gde": "", "land": "", "grade": "sicher"}
+{"q": "Saleph", "kind": "Gewässer", "name": "Göksu", "gde": "", "land": "TR", "grade": "sicher"}
+{"q": "Armenien", "kind": "Land", "name": "Armenien (Kleinarmenien/Kilikien)", "gde": "", "land": "TR", "grade": "wahrscheinlich"}
+{"q": "Tyrus", "kind": "Siedlung", "name": "Tyros (Sur)", "gde": "Tyros (Sur)", "land": "LB", "grade": "sicher"}
+{"q": "Phönizien", "kind": "Region", "name": "Phönizien", "gde": "", "land": "LB", "grade": "sicher"}
+{"q": "Apulien", "kind": "Region", "name": "Apulien", "gde": "", "land": "IT", "grade": "sicher"}
+{"q": "Monreale", "kind": "Siedlung", "name": "Monreale", "gde": "Monreale", "land": "IT", "grade": "sicher"}
+{"q": "Sizilien", "kind": "Region", "name": "Sizilien", "gde": "", "land": "IT", "grade": "sicher"}
+{"q": "Jerusalem", "kind": "Siedlung", "name": "Jerusalem", "gde": "Jerusalem", "land": "IL", "grade": "sicher"}
+{"q": "Homberg", "kind": "Gebäude", "name": "Homberg", "gde": "Wittnau", "land": "AG", "grade": "unsicher"}
+{"q": "Hedingen", "kind": "Siedlung", "name": "Hedingen", "gde": "Hedingen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Teufen", "kind": "Siedlung", "name": "Teufen", "gde": "Freienstein-Teufen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Hauenstein", "kind": "Siedlung", "name": "Hauenstein", "gde": "Laufenburg (Baden)", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Wildegg", "kind": "Gebäude", "name": "Schloss Wildegg", "gde": "Möriken-Wildegg", "land": "AG", "grade": "sicher"}
+{"q": "Wülpelsberg", "kind": "Flur", "name": "Wülpelsberg", "gde": "Habsburg", "land": "AG", "grade": "sicher"}
+{"q": "Büttikon", "kind": "Siedlung", "name": "Büttikon", "gde": "Büttikon", "land": "AG", "grade": "sicher"}
+{"q": "Villingen", "kind": "Siedlung", "name": "Villingen", "gde": "Villingen-Schwenningen", "land": "DE", "grade": "unsicher"}
+{"q": "Hettlingen", "kind": "Siedlung", "name": "Hettlingen", "gde": "Hettlingen", "land": "ZH", "grade": "sicher"}
+{"q": "Altlägern", "kind": "Gebäude", "name": "Burg Alt-Lägern", "gde": "Boppelsen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Ochsenstein", "kind": "Gebäude", "name": "Burg Ochsenstein", "gde": "Reinhardsmunster", "land": "FR", "grade": "wahrscheinlich"}
+{"q": "Madetswil", "kind": "Siedlung", "name": "Madetswil", "gde": "Russikon", "land": "ZH", "grade": "sicher"}
+{"q": "Ifenthal", "kind": "Siedlung", "name": "Ifenthal", "gde": "Hauenstein-Ifenthal", "land": "SO", "grade": "sicher"}
+{"q": "Lupfen", "kind": "Gebäude", "name": "Burg Lupfen", "gde": "Talheim", "land": "DE", "grade": "wahrscheinlich"}
+{"q": "Herrschaft Altregensberg", "kind": "Region", "name": "Altregensberg", "gde": "Regensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Herrschaft Regensberg", "kind": "Region", "name": "Regensberg", "gde": "Regensberg", "land": "ZH", "grade": "sicher"}
+{"q": "Katzenbach", "kind": "Gewässer", "name": "Katzenbach", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Hottingen", "kind": "Siedlung", "name": "Hottingen", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Fluntern", "kind": "Siedlung", "name": "Fluntern", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Küsnacht", "kind": "Siedlung", "name": "Küsnacht", "gde": "Küsnacht", "land": "ZH", "grade": "sicher"}
+{"q": "Mindere Stadt", "kind": "Siedlung", "name": "Kleine Stadt (Zürich, links der Limmat)", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Kleine Stadt Zürich", "kind": "Siedlung", "name": "Kleine Stadt (Zürich, links der Limmat)", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Nürensdorf", "kind": "Siedlung", "name": "Nürensdorf", "gde": "Nürensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Hakab", "kind": "Siedlung", "name": "Hakab", "gde": "Nürensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Baltenswil", "kind": "Siedlung", "name": "Baltenswil", "gde": "Bassersdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Birchwil", "kind": "Siedlung", "name": "Birchwil", "gde": "Nürensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Oberwil", "kind": "Siedlung", "name": "Oberwil", "gde": "Nürensdorf", "land": "ZH", "grade": "sicher"}
+{"q": "Grafschaft Kyburg", "kind": "Region", "name": "Kyburg", "gde": "Illnau-Effretikon", "land": "ZH", "grade": "sicher"}
+{"q": "Chalon-sur-Saône", "kind": "Bistum", "name": "Chalon-sur-Saône", "gde": "Chalon-sur-Saône", "land": "FR", "grade": "sicher"}
+{"q": "Wolfacker", "kind": "Flur", "name": "Wolfacker", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hochstrass", "kind": "Flur", "name": "Hochstrass", "gde": "Baden", "land": "AG", "grade": "unsicher"}
+{"q": "Rain", "kind": "Siedlung", "name": "Rein", "gde": "Rüfenach", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hofstetten", "kind": "Siedlung", "name": "Hofstetten", "gde": "Oberglatt", "land": "ZH", "grade": "unsicher"}
+{"q": "Bözberg", "kind": "Region", "name": "Bözberg", "gde": "Bözberg", "land": "AG", "grade": "sicher"}
+{"q": "Schenkenberg", "kind": "Region", "name": "Schenkenberg", "gde": "Thalheim (AG)", "land": "AG", "grade": "sicher"}
+{"q": "Unterendingen", "kind": "Siedlung", "name": "Unterendingen", "gde": "Endingen", "land": "AG", "grade": "sicher"}
+{"q": "Schwarzer Bären", "kind": "Gebäude", "name": "Schwarzer Bären", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Esch", "kind": "Flur", "name": "Esch", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Geppenhalden", "kind": "Flur", "name": "Geppenhalden", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Heizenholz", "kind": "Flur", "name": "Heizenholz", "gde": "Zürich", "land": "ZH", "grade": "sicher"}
+{"q": "Burghalde", "kind": "Flur", "name": "Burghalde", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Haus zum Igel", "kind": "Gebäude", "name": "Haus zum Igel", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Schinznach", "kind": "Siedlung", "name": "Schinznach-Dorf", "gde": "Schinznach", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Krebsmatt", "kind": "Flur", "name": "Krebsmatt", "gde": "Dietikon", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Pfisterei-Weingarten", "kind": "Flur", "name": "Pfisterei-Weingarten", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Oberer Schartenweg", "kind": "Flur", "name": "Oberer Schartenweg", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Arner", "kind": "Flur", "name": "Arner", "gde": "Baden", "land": "AG", "grade": "unsicher"}
+{"q": "Niederflachs", "kind": "Siedlung", "name": "Niederflachs", "gde": "Bülach", "land": "ZH", "grade": "sicher"}
+{"q": "Enge", "kind": "Flur", "name": "Enge", "gde": "Schlieren", "land": "ZH", "grade": "unsicher"}
+{"q": "Niederhöfli", "kind": "Gebäude", "name": "Niederhöfli", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Gupfen", "kind": "Flur", "name": "Gupfen", "gde": "Würenlos", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Villigen", "kind": "Siedlung", "name": "Villigen", "gde": "Villigen", "land": "AG", "grade": "sicher"}
+{"q": "Stöblis Hof", "kind": "Gebäude", "name": "Stöblis Hof", "gde": "Würenlos", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Mooshalde", "kind": "Flur", "name": "Mooshalde", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Mittlere Trotte", "kind": "Gebäude", "name": "Mittlere Trotte", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Haus zum Pfauen", "kind": "Gebäude", "name": "Haus zum Pfauen", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Heimental", "kind": "Flur", "name": "Heimental", "gde": "Dietikon", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Freienhof", "kind": "Gebäude", "name": "Freienhof", "gde": "Dietikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Bonstetten", "kind": "Siedlung", "name": "Bonstetten", "gde": "Bonstetten", "land": "ZH", "grade": "sicher"}
+{"q": "Holenstrasse", "kind": "Flur", "name": "Holenstrasse", "gde": "Killwangen", "land": "AG", "grade": "unsicher"}
+{"q": "Dornau", "kind": "Flur", "name": "Dornau", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Eselberg", "kind": "Flur", "name": "Eselberg", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Kleine Bäder", "kind": "Siedlung", "name": "Kleine Bäder", "gde": "Ennetbaden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Pfaffenbühl", "kind": "Flur", "name": "Pfaffenbühl", "gde": "Otelfingen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Kaltbrunnen", "kind": "Flur", "name": "Kaltbrunnen", "gde": "Otelfingen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Greppen", "kind": "Flur", "name": "Greppen", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hochbühl", "kind": "Flur", "name": "Hochbühl", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hubacher", "kind": "Flur", "name": "Hubacher", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Märzenacker", "kind": "Flur", "name": "Märzenacker", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Krummer Morgen", "kind": "Flur", "name": "Krummer Morgen", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Affolternbach", "kind": "Gewässer", "name": "Affolternbach", "gde": "Wettingen", "land": "AG", "grade": "unsicher"}
+{"q": "Bruggwetten", "kind": "Flur", "name": "Bruggwetten", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Ungeschlagenes Wiesli", "kind": "Flur", "name": "Ungeschlagenes Wiesli", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Zindelen", "kind": "Flur", "name": "Zindelen", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hofwiese", "kind": "Flur", "name": "Hofwiese", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Brunnwiese", "kind": "Flur", "name": "Brunnwiese", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Lengrund", "kind": "Flur", "name": "Lengrund", "gde": "Wettingen", "land": "AG", "grade": "unsicher"}
+{"q": "Obere Trotte", "kind": "Gebäude", "name": "Obere Trotte", "gde": "Wettingen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Linden", "kind": "Flur", "name": "Linden", "gde": "Schlieren", "land": "ZH", "grade": "unsicher"}
+{"q": "Lange Wiese", "kind": "Flur", "name": "Lange Wiese", "gde": "Wettingen", "land": "AG", "grade": "unsicher"}
+{"q": "Obere Mühle", "kind": "Gebäude", "name": "Obere Mühle", "gde": "Villmergen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Schachner Weingarten", "kind": "Flur", "name": "Schachner Weingarten", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Blumenhof", "kind": "Gebäude", "name": "Blumenhof", "gde": "Schleinikon", "land": "ZH", "grade": "unsicher"}
+{"q": "Rüsler", "kind": "Flur", "name": "Rüsler", "gde": "Neuenhof", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Ulrichsbrunnen", "kind": "Flur", "name": "Ulrichsbrunnen", "gde": "Killwangen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hinterberg", "kind": "Flur", "name": "Hinterberg", "gde": "Killwangen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Gugersberg", "kind": "Flur", "name": "Gugersberg", "gde": "Killwangen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Rüttimass", "kind": "Flur", "name": "Rüttimass", "gde": "Killwangen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Leehalden", "kind": "Flur", "name": "Leehalden", "gde": "Killwangen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hansen Hengarten", "kind": "Flur", "name": "Hansen Hengarten", "gde": "Killwangen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Sparberg", "kind": "Flur", "name": "Sparberg", "gde": "Killwangen", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Rössli", "kind": "Gebäude", "name": "Rössli", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Rohr", "kind": "Flur", "name": "Rohr", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Sparrenberg", "kind": "Siedlung", "name": "Sparrenberg", "gde": "Unterengstringen", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Klausenwiese", "kind": "Flur", "name": "Klausenwiese", "gde": "Zürich", "land": "ZH", "grade": "unsicher"}
+{"q": "Krummenlo", "kind": "Flur", "name": "Krummenlo", "gde": "Zürich", "land": "ZH", "grade": "wahrscheinlich"}
+{"q": "Baldingen", "kind": "Siedlung", "name": "Baldingen", "gde": "Zurzach", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Stein (Baden)", "kind": "Gebäude", "name": "Ruine Stein", "gde": "Baden", "land": "AG", "grade": "sicher"}
+{"q": "Wilder Mann (Baden)", "kind": "Gebäude", "name": "Wilder Mann", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Eidgenossenschaft", "kind": "Land", "name": "Schweizerische Eidgenossenschaft", "gde": "", "land": "CH", "grade": "sicher"}
+{"q": "Reinmatt", "kind": "Flur", "name": "Reinmatt", "gde": "Rüfenach", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Hubmatt", "kind": "Flur", "name": "Hubmatt", "gde": "Rüfenach", "land": "AG", "grade": "unsicher"}
+{"q": "Remigen", "kind": "Siedlung", "name": "Remigen", "gde": "Remigen", "land": "AG", "grade": "sicher"}
+{"q": "Stilli", "kind": "Siedlung", "name": "Stilli", "gde": "Villigen", "land": "AG", "grade": "sicher"}
+{"q": "Linn", "kind": "Siedlung", "name": "Linn", "gde": "Bözberg", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Riniken", "kind": "Siedlung", "name": "Riniken", "gde": "Riniken", "land": "AG", "grade": "sicher"}
+{"q": "Solothurn", "kind": "Siedlung", "name": "Solothurn", "gde": "Solothurn", "land": "SO", "grade": "sicher"}
+{"q": "Kneblen", "kind": "Flur", "name": "Kneblen", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Schinenbüel", "kind": "Flur", "name": "Schinenbüel", "gde": "", "land": "AG", "grade": "unsicher"}
+{"q": "Obere Mooshalde", "kind": "Flur", "name": "Obere Mooshalde", "gde": "", "land": "AG", "grade": "unsicher"}
+{"q": "Sternli", "kind": "Flur", "name": "Sternli", "gde": "", "land": "AG", "grade": "unsicher"}
+{"q": "Schwitzer", "kind": "unklar", "name": "Schwitzer", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Amsler", "kind": "unklar", "name": "Amsler", "gde": "", "land": "", "grade": "unsicher"}
+{"q": "Neusatz", "kind": "Flur", "name": "Neusatz", "gde": "Ennetbaden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Brunnersbüel", "kind": "Flur", "name": "Brunnersbüel", "gde": "Ennetbaden", "land": "AG", "grade": "unsicher"}
+{"q": "Lugenbach", "kind": "Flur", "name": "Lugenbach", "gde": "Wettingen", "land": "AG", "grade": "unsicher"}
+{"q": "Klosterweg", "kind": "Flur", "name": "Klosterweg", "gde": "Ennetbaden", "land": "AG", "grade": "unsicher"}
+{"q": "Langer Baumgarten", "kind": "Flur", "name": "Langer Baumgarten", "gde": "Ennetbaden", "land": "AG", "grade": "unsicher"}
+{"q": "Hüttikon", "kind": "Siedlung", "name": "Hüttikon", "gde": "Hüttikon", "land": "ZH", "grade": "sicher"}
+{"q": "Graben", "kind": "Siedlung", "name": "Graben", "gde": "Bözberg", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Mandach", "kind": "Siedlung", "name": "Mandach", "gde": "Mandach", "land": "AG", "grade": "sicher"}
+{"q": "Bözen", "kind": "Siedlung", "name": "Bözen", "gde": "Böztal", "land": "AG", "grade": "sicher"}
+{"q": "Elfingen", "kind": "Siedlung", "name": "Elfingen", "gde": "Böztal", "land": "AG", "grade": "sicher"}
+{"q": "Steinbrunnen", "kind": "Flur", "name": "Steinbrunnen", "gde": "Bözberg", "land": "AG", "grade": "unsicher"}
+{"q": "Im Graben", "kind": "Siedlung", "name": "Graben", "gde": "Bözberg", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Mörsburg", "kind": "Gebäude", "name": "Mörsburg", "gde": "Winterthur", "land": "ZH", "grade": "sicher"}
+{"q": "Amt Bözberg", "kind": "Region", "name": "Amt Bözberg", "gde": "", "land": "AG", "grade": "sicher"}
+{"q": "Haus Steinbock", "kind": "Gebäude", "name": "Haus Steinbock", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Bruggbach", "kind": "Gewässer", "name": "Bruggbach", "gde": "Baden", "land": "AG", "grade": "unsicher"}
+{"q": "Krummbrunnen", "kind": "Flur", "name": "Krummbrunnen", "gde": "Baden", "land": "AG", "grade": "unsicher"}
+{"q": "Krummbach", "kind": "Gewässer", "name": "Krummbach", "gde": "Baden", "land": "AG", "grade": "unsicher"}
+{"q": "Sandtrotte", "kind": "Gebäude", "name": "Sandtrotte", "gde": "Ennetbaden", "land": "AG", "grade": "wahrscheinlich"}
+{"q": "Haus zur Kanne", "kind": "Gebäude", "name": "Haus zur Kanne", "gde": "Baden", "land": "AG", "grade": "wahrscheinlich"}
