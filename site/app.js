@@ -6,7 +6,9 @@
   const store = { get(k, d) { try { return JSON.parse(localStorage.getItem("wt:" + k)) ?? d; } catch { return d; } }, set(k, v) { try { localStorage.setItem("wt:" + k, JSON.stringify(v)); } catch { /* privat */ } } };
   let B, byKey = new Map(), byLabel = new Map(), T = null, N = null, osd = null, cur = null, marks = [], ticket = 0;
   const fold = (c) => c.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/ß/g, "ss").replace(/[jy]/g, "i").replace(/v/g, "u");
-  const norm = (s) => fold(s).replace(/[^a-z0-9]+/g, " ").trim();
+  /* Doppelkonsonanten zählen einfach; i, x, c und m bleiben wegen der römischen Zahlen */
+  const DB = /([abdefghklnopqrstuwz])\1+/g;
+  const norm = (s) => fold(s).replace(/[^a-z0-9]+/g, " ").replace(DB, "$1").trim();
   const plain = (t) => t.replace(/~~.*?~~/g, "").replace(/\s*\[\?\]/g, "").replace(/[()^]/g, "");
   const thumb = (p, w) => `${p.i}/full/${w},/0/default.jpg`;
   const name = (p) => /^\d+[rv]$/.test(p.l) ? "Blatt " + p.l : ({ V1: "Vorsatz Ir", V2: "Vorsatz Iv", V3: "Titelblatt IIr", V4: "Blatt IIv", "Front cover": "Einband vorn", "Front paste-down": "Spiegel vorn", "Rear paste-down": "Spiegel hinten", "Back cover": "Einband hinten", Spine: "Rücken", "Fore edge": "Vorderschnitt", Head: "Kopfschnitt", Tail: "Fussschnitt" }[p.l] || (/^V\d/.test(p.l) ? "Beilage " + p.l : p.l));
@@ -103,11 +105,11 @@
   }
 
   /* Suche: gefalteter Text mit Rückweg zur Stelle im Original */
-  function index(s) { let f = "", m = []; for (let i = 0; i < s.length; i++) { const c = fold(s[i]); for (const x of c) { if (/[a-z0-9]/.test(x)) { f += x; m.push(i); } else if (f && !f.endsWith(" ")) { f += " "; m.push(i); } } } return { f, m }; }
+  function index(s) { let f = "", m = []; for (let i = 0; i < s.length; i++) { const c = fold(s[i]); for (const x of c) { if (/[a-z0-9]/.test(x)) { if (f.endsWith(x) && /[abdefghklnopqrstuwz]/.test(x)) { m[m.length - 1] = i; continue; } f += x; m.push(i); } else if (f && !f.endsWith(" ")) { f += " "; m.push(i); } } } return { f, m }; }
   async function search(P) {
     nav("suche"); const my = ticket;
     app.innerHTML = `<h1>Suche</h1><div class="filters"><input id="q" type="search" value="${esc(P.get("q") || "")}" placeholder="z. B. Wettingen decima, oder &quot;vogty ze Höng&quot;" aria-label="Suchwort" autofocus><span id="c" class="muted small" role="status"></span></div>
-      <p class="small muted">Mehrere Wörter müssen auf derselben Seite stehen, Wendungen in Anführungszeichen beieinander. Die Suche gleicht i, j und y sowie u und v aus und findet Wortteile.</p><div class="list" id="l"></div><div id="mo"></div>`;
+      <p class="small muted">Mehrere Wörter müssen auf derselben Seite stehen, Wendungen in Anführungszeichen beieinander. Die Suche gleicht i, j und y, u und v sowie doppelte Buchstaben aus und findet Wortteile.</p><div class="list" id="l"></div><div id="mo"></div>`;
     if (!T) { $("c").textContent = "Text wird geladen …"; try { const r = await fetch("data/text.json"); if (!r.ok) throw new Error(r.status); T = await r.json(); N = T.map(index); } catch { if (my === ticket) $("c").textContent = "Der Text konnte nicht geladen werden."; return; } if (my !== ticket) return; }
     const draw = () => {
       const v = $("q").value.trim(); history.replaceState(null, "", "#/suche" + (v ? "?q=" + encodeURIComponent(v) : ""));
