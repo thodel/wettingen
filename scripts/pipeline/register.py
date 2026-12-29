@@ -91,6 +91,7 @@ def persons(N):
         if not any(e['full'] or e['r'] or e['h'] or e['kin'] for e in g): continue
         name=best(n['n'] for n in ms); ys=[n['y'] for n in ms if n['y']]; top=lambda k,m:[v for v,_ in Counter(n[k] for n in ms if n.get(k)).most_common(m)]
         roles,homes,kin=top('role',4),[h for h,_ in Counter(home(n) for n in ms if home(n)).most_common(4)],top('kin',4)
+        roles=list(dict.fromkeys(y.strip() for x in roles for y in x.split(',') if y.strip()))[:4]   # «Ratsherr, Ritter» und «Ritter» nennen ein Amt nur einmal
         lab=name if ms[0]['full'] else f"{name} ({', '.join(filter(None,[roles[0] if roles else '',homes[0] if homes else '']))or kin[0]})" if roles or homes or kin else name
         out.append(dict(name=lab,n=len(ms),pieces=len({n['piece'] for n in ms}),y=[min(ys),max(ys)] if ys else None,sex=best(n.get('sex') for n in ms),roles=roles,homes=homes,kin=kin,part=[x for x in top('part',5) if x!='genannt'],full=ms[0]['full'],ms=ms,norm=name))
     return out
