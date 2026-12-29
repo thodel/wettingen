@@ -1,0 +1,23 @@
+.text .line.k-h { font-weight: 600; font-size: 1.12em; margin-top: 1em; }
+.text .line.k-h + .line.k-h { margin-top: 0; }
+.text .line.k-s { margin-top: 1em; }
+.text .line.k-m { margin-left: 2.5em; font-size: .9em; color: var(--muted); border-left: 2px solid var(--line); padding-left: .7em; }
+.text .line.k-f, .text .line.k-p { font-size: .85em; color: var(--muted); }
+.text .line.k-z { font: italic .9rem var(--ui-font); color: var(--muted); }
+.text .line.hit { background: var(--date-bg); border-radius: 3px; }
+.text .br { display: none; } .br-on .text .br, .br-on.text .br { display: inline; color: var(--muted); }
+.flow .line { display: inline; } .flow .line.k-h, .flow .line.k-m, .flow .line.k-f, .flow .line.k-p, .flow .line.k-z { display: block; } .flow .line.k-s::before { content: ""; display: block; height: 1em; }
+.thumbs img { aspect-ratio: 3 / 4; object-fit: cover; background: var(--chip); }
+.thumbs a.leer { opacity: .55; }
+.list > .drow { grid-template-columns: 6rem minmax(0, 1fr); }
+.secs { list-style: none; padding: 0; margin: 0; } .secs li { padding: 5px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 8.5rem 1fr; gap: 12px; } .secs span { color: var(--muted); }
+.jump { display: flex; gap: 8px; align-items: center; margin: 12px 0; } .jump input { font: inherit; width: 8em; padding: 6px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); color: var(--ink); }
+.jump button { padding: 6px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--chip); cursor: pointer; }
+.imgcap { padding: 0 14px; }
+#more { padding: 8px 16px; margin: 12px 0; border: 1px solid var(--line); border-radius: 6px; background: var(--chip); cursor: pointer; }
+@media (max-width: 700px) { .list > .drow, .secs li { grid-template-columns: 1fr; gap: 2px; } }
+.text { font-size: 1rem; line-height: 1.6; }
+.text .line { padding-left: 1.6em; text-indent: -1.6em; }
+.text .line.k-m { text-indent: 0; }
+.flow .text .line { padding-left: 0; text-indent: 0; }
+.text a.reg { color: inherit; text-decoration: underline dotted var(--muted); text-underline-offset: 3px; }
